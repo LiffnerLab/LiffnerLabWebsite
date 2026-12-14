@@ -215,3 +215,12 @@ main { text-align: center; }
 .circles { padding-left: 0; }
 .band-left, .band-right { align-items: center; }
 .band-right .pill { margin-top: -40px; }
+
+/* Mobile menu: full-screen overlay, logo and close button stay on top */
+.site-header { position: relative; z-index: 40; }
+.wordmark, .nav-mobile summary { position: relative; z-index: 52; }
+.nav-mobile nav { position: fixed; inset: 0; top: 0; z-index: 51; justify-content: center; padding: 96px 0 48px; border-bottom: 0; overflow-y: auto; }
+.nav-mobile summary span { transition: transform 0.2s ease; }
+.nav-mobile[open] summary span:first-child { transform: translateY(5.75px) rotate(45deg); }
+.nav-mobile[open] summary span:last-child { transform: translateY(-5.75px) rotate(-45deg); }
+body:has(.nav-mobile[open]) { overflow: hidden; }

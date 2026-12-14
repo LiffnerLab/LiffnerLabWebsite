@@ -60,5 +60,11 @@
   </div>
   <p class="wrap copyright">© {{ year }} {{ site.lab_name }}</p>
 </footer>
+<script>
+  // Close the mobile menu after choosing a link
+  document.querySelectorAll('.nav-mobile nav a').forEach(function (a) {
+    a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
+  });
+</script>
 </body>
 </html>
