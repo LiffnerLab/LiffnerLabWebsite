@@ -215,6 +215,3 @@ main { text-align: center; }
 .circles { padding-left: 0; }
 .band-left, .band-right { align-items: center; }
 .band-right .pill { margin-top: -40px; }
-.footer-grid { text-align: center; }
-.footer-grid > * { display: flex; flex-direction: column; align-items: center; }
-.copyright { text-align: center; }
