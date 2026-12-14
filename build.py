@@ -143,6 +143,7 @@ def main():
         published=published,
         preprints=preprints,
         year=date.today().year,
+        build_id=__import__("time").strftime("%Y%m%d%H%M%S"),
     )
 
     if OUT.exists():
