@@ -5,6 +5,11 @@
 #   image: optional file in static/images/
 
 - date: December 2026
+  title: ADAPT Christmas party in Belair National Park
+  text: The ADAPT parasitology group wrapped up the year with a Christmas barbecue in Belair National Park.
+  image: news-adapt-xmas-2026.jpg
+
+- date: December 2026
   title: Teaching expansion microscopy at Concepts in Parasitology
   text: Ben joined the teaching team at CiP 2026, introducing a new expansion microscopy module with Simona Seizova, nine years after attending the course himself.
   image: news-cip-2026.jpg
