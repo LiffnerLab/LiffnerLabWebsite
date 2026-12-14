@@ -1,0 +1,34 @@
+# Lab members. Put photos in static/images/ and set photo: to the file name.
+# Order here is the order on the page.
+
+members:
+  - name: Benjamin Liffner
+    role: Team Leader
+    photo: ""
+  - name: Toni
+    role: Lab Manager
+    photo: ""
+  - name: Joe van den Bergh
+    role: PhD Student
+    photo: ""
+  - name: Joyeeta
+    role: PhD Student
+    photo: ""
+  - name: Vanessa
+    role: PhD Student
+    photo: ""
+  - name: Shamit
+    role: PhD Student
+    photo: ""
+  - name: Andrew
+    role: MRes Student
+    photo: ""
+  - name: Mehek
+    role: MRes Student
+    photo: ""
+
+# Past members, newest first. Example:
+#   - years: 2025–2026
+#     name: Jane Smith
+#     role: Honours student
+alumni: []

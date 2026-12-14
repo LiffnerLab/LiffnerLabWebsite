@@ -1,0 +1,4 @@
+{% macro picture(file, label, cls="") -%}
+{%- if file -%}<img src="static/images/{{ file }}" alt="{{ label }}" class="{{ cls }}" loading="lazy">
+{%- else -%}<div class="placeholder {{ cls }}" role="img" aria-label="{{ label }}"><span>{{ label }}</span></div>{%- endif -%}
+{%- endmacro %}

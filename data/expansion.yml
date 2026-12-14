@@ -1,0 +1,28 @@
+# The "Expansion" panel: introduction, resources and datasets.
+
+intro: Expansion microscopy physically enlarges fixed cells in a swellable gel, so a standard confocal can resolve structures once only visible by electron microscopy. We run U-ExM (~4×) and MAGNIFY (~10×), and share what we learn.
+
+resources:
+  - title: U-ExM Atlas of *Plasmodium falciparum*
+    url: https://doi.org/10.7554/eLife.88088
+    text: Intraerythrocytic development, imaged and shared openly.
+  - title: MoTissU-ExM
+    url: https://doi.org/10.1186/s44330-024-00013-4
+    text: Expansion of mosquito tissues together with their parasites.
+  - title: ExM Protocols
+    url: ""
+    text: "[Links to protocols.io versions of our U-ExM and MAGNIFY protocols]"
+  - title: Technical Reports
+    url: ""
+    text: Head-to-head reagent and method comparisons. Coming soon.
+
+# ExM datasets. Copy a block to add another.
+datasets:
+  - title: U-ExM Atlas of *P. falciparum* intraerythrocytic development
+    details: Dryad · images from *eLife* 2023
+    data_url: ""          # paste the Dryad link here
+    paper_url: https://doi.org/10.7554/eLife.88088
+  - title: "[Dataset name]"
+    details: "[Repository] · [Organism, stages, stains]"
+    data_url: ""
+    paper_url: ""

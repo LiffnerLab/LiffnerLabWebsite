@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% from "macros.html" import picture %}
+{% block content %}
+
+<section class="hero wrap">
+  <h1>{{ site.title }}</h1>
+  <p class="affiliation">We are part of the
+    <span class="ink-underline"><a href="{{ site.school_url }}">{{ site.school_name }}</a><svg aria-hidden="true" viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 8 C 60 4, 140 3, 298 6 M30 11 C 110 8, 200 8, 270 10"/></svg></span>
+    at
+    <span class="ink-circle">{{ site.university_name }}<svg aria-hidden="true" viewBox="0 0 300 70" preserveAspectRatio="none"><path d="M40 8 C 150 -4, 300 6, 296 36 C 292 62, 120 70, 20 58 C -10 52, -4 20, 60 10 C 120 2, 200 4, 250 12"/></svg></span>
+  </p>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ site.mission }}</h2>
+    <div class="band-grid">
+      <div class="band-left">
+        <a href="#research" class="pill">Parasite Cell Biology</a>
+        <div class="circles">
+          {% for img in site.images.black_band_circles %}{{ picture(img, "Expanded parasite", "circle") }}{% endfor %}
+        </div>
+      </div>
+      <div class="band-right">
+        {{ picture(site.images.expansion_collage, "Collage of expanded parasites and mosquito tissues", "collage") }}
+        <a href="#expansion" class="pill">Expansion Microscopy Hub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="wrap section">
+  <h2 class="display">Research</h2>
+  <div class="themes">
+    {% set corners = ["blob-a", "blob-b", "blob-c", "blob-d"] %}
+    {% for t in research %}
+    <article class="theme">
+      {{ picture(t.image, t.title | replace("*", ""), "theme-img " ~ corners[loop.index0 % 4]) }}
+      <div class="theme-text">
+        <h3>{{ t.title | md }}</h3>
+        <p>{{ t.text | md }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="expansion" class="wrap section">
+  <div class="panel panel-apricot">
+    <h2 class="panel-title">Expansion</h2>
+    <p class="lead">{{ expansion.intro | md }}</p>
+    <div class="resource-list">
+      {% for r in expansion.resources %}
+      <div>
+        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
+        <p>{{ r.text | md }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div id="datasets" class="datasets">
+      <h3 class="display small">ExM Datasets</h3>
+      <p class="lead">Our expansion microscopy image data are openly available for anyone to explore and reanalyse.</p>
+      <div class="dataset-grid">
+        {% for d in expansion.datasets %}
+        <div class="dataset">
+          <div class="dataset-title">{{ d.title | md }}</div>
+          <p>{{ d.details | md }}</p>
+          <div class="dataset-links">
+            {% if d.data_url %}<a href="{{ d.data_url }}">Data</a>{% else %}<span class="muted">[Data link]</span>{% endif %}
+            {% if d.paper_url %}<a href="{{ d.paper_url }}">Paper</a>{% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="papers" class="wrap">
+  <div class="panel panel-lilac">
+    <h2 class="panel-title">Featured publications</h2>
+    <div class="pub-list">
+      {% for p in featured %}
+      <div class="pub">
+        <h3><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></h3>
+        <p>{{ p.authors | authors(limit=4) }} · <em>{{ p.journal }}</em> ({{ p.year }})</p>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="center"><a href="publications.html" class="btn">All Publications</a></div>
+  </div>
+  {{ picture(site.images.featured_micrograph, "Featured micrograph", "featured-micrograph") }}
+</section>
+
+<section id="team" class="wrap section">
+  <h2 class="display">Current members</h2>
+  <div class="team">
+    {% for m in people.members %}
+    <div class="member">
+      {{ picture(m.photo, m.name, "avatar") }}
+      <div class="member-name">{{ m.name }}</div>
+      <div class="member-role">{{ m.role }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  {% if people.alumni %}
+  <h3 class="display small">Alumni</h3>
+  <ul class="alumni">
+    {% for a in people.alumni %}<li>{{ a.years }} ¦ <strong>{{ a.name }}</strong>, {{ a.role }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<section class="wrap section">
+  <div class="lab-life">
+    <h2 class="display">Lab Life</h2>
+    <div class="lab-life-grid">
+      {% for img in site.images.lab_life %}{{ picture(img, "Lab photo", "life") }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="join" class="wrap section center">
+  <h2 class="display">Join Us</h2>
+  <p class="join-text">{{ site.join_text }}</p>
+  <a href="mailto:{{ site.email }}" class="btn">Get in touch</a>
+</section>
+
+{% endblock %}

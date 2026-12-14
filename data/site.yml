@@ -1,0 +1,36 @@
+# General lab details used across the whole site.
+
+lab_name: LiffnerLab
+title: Cell Biology of Apicomplexan Parasites
+mission: We study how parasites build, organise and divide their cells using Expansion Microscopy
+
+# The "We are part of..." line on the home page
+school_name: School of Biological Sciences
+school_url: https://www.adelaide.edu.au/about/school/biological-sciences/
+university_name: Adelaide University
+
+email: Benjamin.liffner@adelaide.edu.au
+address:
+  - Molecular Life Sciences Building
+  - North Terrace, Adelaide SA 5005
+
+orcid: 0000-0002-1573-6139
+google_scholar: https://scholar.google.com/citations?user=XhpdTqsAAAAJ&hl=en
+
+join_text: We welcome enquiries from prospective Honours, Master of Research and PhD students, and postdocs, interested in parasite cell biology and imaging.
+
+acknowledgement: We acknowledge the Kaurna people, the Traditional Custodians of the land on which we live and work.
+
+# Funder logos for the footer. Put logo files in static/images/ and set image: to the file name.
+funders:
+  - name: Australian Research Council
+    image: ""
+  - name: Adelaide University
+    image: ""
+
+# Home page images (put files in static/images/). Leave blank to show a placeholder.
+images:
+  featured_micrograph: ""   # wide image on black under Featured publications
+  expansion_collage: ""     # large circle in the black band
+  black_band_circles: ["", "", ""]
+  lab_life: ["", "", ""]
