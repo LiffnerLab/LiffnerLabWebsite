@@ -22,3 +22,9 @@
 - image: gallery-tissue-blue.jpg
   caption: Expanded mosquito tissue
   wide: true
+- image: gallery-sporozoite.jpg
+  caption: An expanded sporozoite
+- image: gallery-oocyst-pink.jpg
+  caption: A whole expanded oocyst
+- image: gallery-dividing-parasite.jpg
+  caption: Parasite nuclei (cyan) during division
