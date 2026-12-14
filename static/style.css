@@ -45,8 +45,9 @@ h1, h2, h3 { line-height: 1.15; }
 
 /* Hero */
 .hero { padding-top: 72px; padding-bottom: 88px; }
-.hero h1 { margin: 0 0 56px; font-size: clamp(44px, 7vw, 76px); font-weight: 600; max-width: 900px; line-height: 1.08; }
-.affiliation { margin: 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.6; }
+.hero h1 { margin: 0; font-size: clamp(44px, 7vw, 76px); font-weight: 600; max-width: 900px; line-height: 1.08; }
+.affiliation { margin: 0; font-size: 22px; line-height: 1.6; }
+.affiliation-block { text-align: center; padding-bottom: 56px; }
 .ink-underline, .ink-circle { position: relative; display: inline-block; }
 .ink-circle { padding: 0 6px; }
 .ink-underline svg { position: absolute; left: -2%; bottom: -8px; width: 104%; height: 12px; overflow: visible; }
@@ -135,7 +136,7 @@ div.featured-micrograph { height: 420px; }
 .life { width: 100%; aspect-ratio: 4 / 3; border-radius: 56px; object-fit: cover; }
 
 /* Join */
-#join { padding-bottom: 104px; }
+#join { padding-bottom: 72px; }
 .join-text { margin: 0 auto; max-width: 680px; }
 
 /* Footer */
@@ -156,7 +157,6 @@ div.featured-micrograph { height: 420px; }
   .nav-desktop { display: none; }
   .nav-mobile { display: block; }
   .hero { padding-top: 32px; padding-bottom: 64px; }
-  .hero h1 { margin-bottom: 36px; }
   .band { padding: 64px 0 72px; }
   .band-left, .band-right { align-items: center; }
   .circles { padding-left: 0; justify-content: center; }
