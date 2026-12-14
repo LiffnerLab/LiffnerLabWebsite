@@ -135,6 +135,7 @@ def main():
         research=load("research.yml") or [],
         expansion=load("expansion.yml") or {},
         people=load("people.yml") or {},
+        news=load("news.yml") or [],
         featured=featured,
         published=published,
         preprints=preprints,
@@ -144,7 +145,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT / "static")
-    for page in ["index.html", "publications.html"]:
+    for page in ["index.html", "publications.html", "news.html"]:
         (OUT / page).write_text(env.get_template(page).render(**ctx, page=page), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     cname = ROOT / "CNAME"

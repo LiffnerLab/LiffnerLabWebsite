@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import picture %}
+{% from "macros.html" import picture, news_card %}
 {% block content %}
 
 <section class="hero wrap">
@@ -42,6 +42,16 @@
       </div>
     </article>
     {% endfor %}
+  </div>
+</section>
+
+<section id="news" class="wrap section">
+  <div class="section-head">
+    <h2 class="display">Lab News</h2>
+    <a href="news.html">All news</a>
+  </div>
+  <div class="news-grid">
+    {% for n in news[:3] %}{{ news_card(n) }}{% endfor %}
   </div>
 </section>
 
@@ -90,7 +100,7 @@
     </div>
     <div class="center"><a href="publications.html" class="btn">All Publications</a></div>
   </div>
-  {{ picture(site.images.featured_micrograph, "Featured micrograph", "featured-micrograph") }}
+  {% if site.images.featured_micrograph %}{{ picture(site.images.featured_micrograph, "Featured micrograph", "featured-micrograph") }}{% endif %}
 </section>
 
 <section id="team" class="wrap section">

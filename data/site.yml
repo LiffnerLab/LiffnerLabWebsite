@@ -27,10 +27,18 @@ funders:
     image: ""
   - name: Adelaide University
     image: ""
+  - name: National Health and Medical Research Council
+    image: ""
 
 # Home page images (put files in static/images/). Leave blank to show a placeholder.
 images:
-  featured_micrograph: ""   # wide image on black under Featured publications
-  expansion_collage: ""     # large circle in the black band
-  black_band_circles: ["", "", ""]
-  lab_life: ["", "", ""]
+  featured_micrograph: ""   # wide image on black under Featured publications (needs a high-res image)
+  expansion_collage: mosquito-expanded-detail.jpg   # large circle in the black band
+  black_band_circles: [oocyst.jpg, sporozoite.jpg]
+  lab_life:
+    - life-embl-malaria.jpg
+    - life-tu-wien.jpg
+    - life-microscope.jpg
+    - news-icopa.jpg
+    - news-joe-asp.jpg
+    - news-cip-2026.jpg

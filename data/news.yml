@@ -1,0 +1,55 @@
+# Lab news, newest first. The three newest appear on the home page;
+# all of them appear on the News page. Copy a block to add an item.
+#   date:  shown as written
+#   url:   optional link for the headline
+#   image: optional file in static/images/
+
+- date: December 2026
+  title: Teaching expansion microscopy at Concepts in Parasitology
+  text: Ben joined the teaching team at CiP 2026, introducing a new expansion microscopy module with Simona Seizova, nine years after attending the course himself.
+  image: news-cip-2026.jpg
+
+- date: December 2026
+  title: Mentors for Whyalla
+  url: https://adelaide.edu.au/about/aura/mentors-for-whyalla---can-you-help-/
+  text: Ben is helping build a network of Adelaide-based staff and students with Whyalla connections to support outreach and opportunities in the town where he grew up.
+
+- date: November 2026
+  title: "Up Close & Down Under: expansion microscopy bootcamp at WEHI"
+  text: For the third year running, Ben spoke and demonstrated at the expansion microscopy course at the WEHI Centre for Dynamic Imaging.
+  image: news-wehi-bootcamp.jpg
+
+- date: November 2026
+  title: Expanding the parasite universe with expansion microscopy
+  url: https://doi.org/10.1016/j.pt.2026.10.006
+  text: Our review with Ramiro Tomasina in *Trends in Parasitology*, covering nearly 200 parasitology studies that have used expansion microscopy.
+
+- date: September 2026
+  title: Rhoptry biogenesis in *Plasmodium* sporozoites, published in *J Cell Biol*
+  url: https://doi.org/10.1083/jcb.202602062
+  text: Expanded oocysts and salivary gland sporozoites reveal that sporozoite rhoptries form after mitosis, in two distinct pairs.
+
+- date: September 2026
+  title: Toni's TPK paper in *PNAS*
+  url: https://lnkd.in/gHMFPqQb
+  text: Toni Fathoni's PhD work shows that thiamine pyrophosphokinase is essential for sporozoite formation in mosquitoes.
+
+- date: August 2026
+  title: NHMRC Investigator Grant
+  text: Ben was awarded an NHMRC Investigator Grant, supporting the lab's research for the next five years.
+
+- date: August 2026
+  title: Expansion microscopy symposium at ICOPA 2026
+  text: Ben co-chaired an expansion microscopy session in Montreal with Ramiro Tomasina, featuring work across trypanosomes, *Giardia*, *Toxoplasma* and *Plasmodium*.
+  image: news-icopa.jpg
+
+- date: July 2026
+  title: Giant mosquitoes in *The Scientist*
+  url: https://www.the-scientist.com/whole-mosquito-imaging-offers-a-new-window-into-malaria-parasites-74718
+  text: Our whole-mosquito expansion microscopy was featured in *The Scientist*.
+  image: mosquito-whole-expanded.jpg
+
+- date: June 2026
+  title: Joe presents at the Australian Society for Parasitology conference
+  text: Joe van den Bergh presented his Honours work developing expansion microscopy for whole arthropods.
+  image: news-joe-asp.jpg
