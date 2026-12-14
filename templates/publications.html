@@ -7,10 +7,10 @@
   <h1 class="display">Publications</h1>
 </section>
 
-{% if preprints %}
 <section class="wrap">
   <div class="panel panel-apricot">
     <h2 class="panel-title">Preprints</h2>
+    {% if not preprints %}<p class="muted">No preprints at the moment.</p>{% endif %}
     <div class="pub-list">
       {% for p in preprints %}
       <div class="pub">
@@ -21,7 +21,6 @@
     </div>
   </div>
 </section>
-{% endif %}
 
 <section class="wrap section">
   <div class="panel panel-lilac">

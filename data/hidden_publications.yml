@@ -1,0 +1,10 @@
+# DOIs of items from ORCID that should not appear on the site
+# (for example, preprints that have since been published in a journal
+# under a different title). One DOI per line.
+
+- 10.1101/2025.04.09.648058
+- 10.1101/2022.11.22.517223
+- 10.1101/2021.09.25.461816
+- 10.1101/2020.11.26.400549
+- 10.1101/2020.02.13.947507
+- 10.1101/646299

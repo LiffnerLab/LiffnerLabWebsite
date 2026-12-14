@@ -122,6 +122,8 @@ def main():
     site = load("site.yml")
     fallback = json.load(open(DATA / "publications_fallback.json", encoding="utf-8"))
     works = fetch_orcid(site["orcid"], fallback) or fallback
+    hidden = {str(d).lower() for d in (load("hidden_publications.yml") or [])}
+    works = [w for w in works if (w.get("doi") or "").lower() not in hidden]
     published, preprints = split_publications(works)
 
     by_doi = {(w["doi"] or "").lower(): w for w in published + preprints}
