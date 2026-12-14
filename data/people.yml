@@ -22,4 +22,10 @@ members:
 #   - years: 2025–2026
 #     name: Jane Smith
 #     role: Honours student
-alumni: []
+alumni:
+  - years: "2025"
+    name: Nick Piwon
+    role: Visiting Scientist
+  - years: "2025"
+    name: Leonhard Arinanto
+    role: Visiting Scientist
