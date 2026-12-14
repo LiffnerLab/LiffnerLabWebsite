@@ -233,3 +233,10 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .lab-life-grid { display: block; columns: 3 260px; column-gap: 20px; }
 .lab-life-grid .life { display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 32px; margin: 0 0 20px; break-inside: avoid; }
 @media (max-width: 720px) { .lab-life-grid { columns: 1; } }
+
+/* Lab News panel */
+:root { --sage: #DCE8D8; }
+.panel-sage { background: var(--sage); border-radius: 140px 0 0 0; }
+.panel-sage .news-img { background: var(--cream); }
+.panel-sage .news-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .panel-sage .news-grid { grid-template-columns: 1fr; } .panel-sage { border-radius: 80px 0 0 0; padding: 48px 20px 40px; } }

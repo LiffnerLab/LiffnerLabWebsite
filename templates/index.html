@@ -41,12 +41,14 @@
 </section>
 
 <section id="news" class="wrap section">
+  <div class="panel panel-sage">
   <div class="section-head">
     <h2 class="display">Lab News</h2>
     <a href="news.html">All news</a>
   </div>
   <div class="news-grid">
     {% for n in news[:3] %}{{ news_card(n) }}{% endfor %}
+  </div>
   </div>
 </section>
 
