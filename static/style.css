@@ -228,3 +228,8 @@ body:has(.nav-mobile[open]) { overflow: hidden; }
 /* Funder logos */
 img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .funders { align-items: center; gap: 20px 28px; }
+
+/* Lab Photos: masonry, photos keep their own shape */
+.lab-life-grid { display: block; columns: 3 260px; column-gap: 20px; }
+.lab-life-grid .life { display: block; width: 100%; height: auto; aspect-ratio: auto; border-radius: 32px; margin: 0 0 20px; break-inside: avoid; }
+@media (max-width: 720px) { .lab-life-grid { columns: 1; } }
