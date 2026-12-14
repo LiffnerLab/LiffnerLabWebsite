@@ -111,6 +111,12 @@
     </div>
     {% endfor %}
   </div>
+  {% if people.summer %}
+  <h3 class="display small">Summer Students</h3>
+  <ul class="alumni">
+    {% for a in people.summer %}<li>{{ a.years }} · <strong>{{ a.name }}</strong>, {{ a.role }}</li>{% endfor %}
+  </ul>
+  {% endif %}
   {% if people.alumni %}
   <h3 class="display small">Alumni</h3>
   <ul class="alumni">

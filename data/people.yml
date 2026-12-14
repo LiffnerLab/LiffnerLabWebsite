@@ -18,6 +18,12 @@ members:
     role: MRes Student (from 2027)
     photo: ""
 
+# Current summer scholarship students (listed by name only, no photos)
+summer:
+  - years: "2026–27 (until Feb 2027)"
+    name: Trung Ha Pham
+    role: Summer Scholarship Student
+
 # Past members, newest first. Example:
 #   - years: 2025–2026
 #     name: Jane Smith
@@ -29,3 +35,6 @@ alumni:
   - years: "2025"
     name: Leonhard Arinanto
     role: Visiting Scientist
+  - years: "2024"
+    name: Harry Ta
+    role: Summer Scholarship Student
