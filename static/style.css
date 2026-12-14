@@ -202,3 +202,19 @@ div.featured-micrograph { height: 420px; }
   .gallery figure.wide { grid-column: auto; }
   .gallery figure.wide img { aspect-ratio: 16 / 9; }
 }
+
+/* Centre-aligned text by default */
+main { text-align: center; }
+.hero h1, .band h2, .lead, .join-text, .affiliation { margin-left: auto; margin-right: auto; }
+.lead { margin-bottom: 32px; }
+.lab-life .display { margin-left: 0; }
+.section-head { flex-direction: column; align-items: center; }
+.theme { justify-content: center; }
+.theme-text { text-align: center; }
+.dataset-links, .funders, .circles { justify-content: center; }
+.circles { padding-left: 0; }
+.band-left, .band-right { align-items: center; }
+.band-right .pill { margin-top: -40px; }
+.footer-grid { text-align: center; }
+.footer-grid > * { display: flex; flex-direction: column; align-items: center; }
+.copyright { text-align: center; }
