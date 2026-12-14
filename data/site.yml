@@ -35,7 +35,7 @@ funders:
 images:
   featured_micrograph: mosquito-whole-1000um.jpg   # wide image on black under Featured publications
   expansion_collage: tissue-flythrough.mp4   # large circle in the black band (image or .mp4 video)
-  black_band_circles: [oocyst-flythrough.mp4, sporozoite-flythrough.mp4]
+  black_band_circles: [oocyst-flythrough.mp4, karenia-flythrough.mp4]
   lab_life:
     - life-embl-malaria.jpg
     - life-tu-wien.jpg
