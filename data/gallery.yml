@@ -1,0 +1,24 @@
+# Image gallery on the home page. Put files in static/images/.
+#   wide: true  makes an image span two columns (good for landscape images)
+# Captions are first drafts: please check and correct them.
+
+- image: gallery-midgut-oocysts.jpg
+  caption: Oocysts developing in an expanded mosquito midgut
+  wide: true
+- image: gallery-sporozoite-budding.jpg
+  caption: Sporozoites budding inside an oocyst
+- image: gallery-salivary-gland-sporozoites.jpg
+  caption: Sporozoites packed into a mosquito salivary gland
+- image: gallery-epithelium.jpg
+  caption: Expanded mosquito tissue, cell outlines and nuclei
+  wide: true
+- image: gallery-oocyst-sporozoites.jpg
+  caption: A mature oocyst full of sporozoites
+- image: gallery-tissue-sporozoites.jpg
+  caption: Sporozoites (yellow) among mosquito cells
+- image: gallery-oocyst-wide.jpg
+  caption: Sporozoites throughout an expanded tissue
+  wide: true
+- image: gallery-tissue-blue.jpg
+  caption: Expanded mosquito tissue
+  wide: true

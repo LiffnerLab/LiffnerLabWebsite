@@ -136,6 +136,7 @@ def main():
         expansion=load("expansion.yml") or {},
         people=load("people.yml") or {},
         news=load("news.yml") or [],
+        gallery=load("gallery.yml") or [],
         featured=featured,
         published=published,
         preprints=preprints,

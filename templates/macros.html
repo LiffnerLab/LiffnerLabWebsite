@@ -1,5 +1,6 @@
 {% macro picture(file, label, cls="") -%}
-{%- if file -%}<img src="static/images/{{ file }}" alt="{{ label }}" class="{{ cls }}" loading="lazy">
+{%- if file and file.endswith(".mp4") -%}<video src="static/video/{{ file }}" poster="static/video/{{ file[:-4] }}.jpg" class="{{ cls }}" autoplay muted loop playsinline aria-label="{{ label }}"></video>
+{%- elif file -%}<img src="static/images/{{ file }}" alt="{{ label }}" class="{{ cls }}" loading="lazy">
 {%- else -%}<div class="placeholder {{ cls }}" role="img" aria-label="{{ label }}"><span>{{ label }}</span></div>{%- endif -%}
 {%- endmacro %}
 

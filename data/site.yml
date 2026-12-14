@@ -30,11 +30,12 @@ funders:
   - name: National Health and Medical Research Council
     image: ""
 
-# Home page images (put files in static/images/). Leave blank to show a placeholder.
+# Home page images (put files in static/images/, videos in static/video/). Leave blank to show a placeholder.
+# Videos (.mp4) play silently on a loop; add a .jpg with the same name in static/video/ as the still frame.
 images:
-  featured_micrograph: ""   # wide image on black under Featured publications (needs a high-res image)
-  expansion_collage: mosquito-expanded-detail.jpg   # large circle in the black band
-  black_band_circles: [oocyst.jpg, sporozoite.jpg]
+  featured_micrograph: mosquito-whole-1000um.jpg   # wide image on black under Featured publications
+  expansion_collage: tissue-flythrough.mp4   # large circle in the black band (image or .mp4 video)
+  black_band_circles: [oocyst-flythrough.mp4, sporozoite-flythrough.mp4]
   lab_life:
     - life-embl-malaria.jpg
     - life-tu-wien.jpg

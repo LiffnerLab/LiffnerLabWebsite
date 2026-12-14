@@ -35,12 +35,24 @@
     {% set corners = ["blob-a", "blob-b", "blob-c", "blob-d"] %}
     {% for t in research %}
     <article class="theme">
-      {{ picture(t.image, t.title | replace("*", ""), "theme-img " ~ corners[loop.index0 % 4]) }}
+      {{ picture(t.image, t.title | replace("*", ""), "theme-img " ~ corners[loop.index0 % 4] ~ (" fit-contain" if t.fit == "contain" else "")) }}
       <div class="theme-text">
         <h3>{{ t.title | md }}</h3>
         <p>{{ t.text | md }}</p>
       </div>
     </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="gallery" class="wrap section">
+  <h2 class="display">Gallery</h2>
+  <div class="gallery">
+    {% for g in gallery %}
+    <figure class="{{ 'wide' if g.wide }}">
+      <img src="static/images/{{ g.image }}" alt="{{ g.caption }}" loading="lazy">
+      <figcaption>{{ g.caption | md }}</figcaption>
+    </figure>
     {% endfor %}
   </div>
 </section>

@@ -3,13 +3,14 @@
 
 - title: "*Plasmodium* cell biology"
   text: How malaria parasites build rhoptries, the apicoplast and the nucleus as they divide.
-  image: oocyst-sporozoite-mosquito.jpg
+  image: oocyst-development.jpg
+  fit: contain   # show the whole image rather than cropping to fill the shape
 - title: "*Cryptosporidium* cell biology, drugs & vaccines"
   text: Mapping how *Cryptosporidium* organises its cell, screening for new drugs and developing vaccine candidates.
   image: ""
 - title: Whole-arthropod expansion
   text: Expanding whole mosquitoes to see parasites inside intact host tissues, as featured in [*The Scientist*](https://www.the-scientist.com/whole-mosquito-imaging-offers-a-new-window-into-malaria-parasites-74718).
-  image: mosquito-whole-expanded.jpg
+  image: mosquito-thorax.jpg
 - title: "*Karenia* cell biology"
   text: The cell biology of toxic, bloom-forming *Karenia* algae.
   image: ""
