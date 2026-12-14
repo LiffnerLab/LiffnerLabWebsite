@@ -20,9 +20,9 @@ resources:
 datasets:
   - title: U-ExM Atlas of *P. falciparum* intraerythrocytic development
     details: Dryad · images from *eLife* 2023
-    data_url: ""          # paste the Dryad link here
+    data_url: https://datadryad.org/dataset/doi:10.5061/dryad.9s4mw6mp4
     paper_url: https://doi.org/10.7554/eLife.88088
-  - title: "[Dataset name]"
-    details: "[Repository] · [Organism, stages, stains]"
-    data_url: ""
-    paper_url: ""
+  - title: Rhoptry biogenesis in *Plasmodium* sporozoites
+    details: BioImage Archive · images from *J Cell Biol* 2026
+    data_url: https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3848
+    paper_url: https://doi.org/10.1083/jcb.202602062
