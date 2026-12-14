@@ -40,18 +40,6 @@
   </div>
 </section>
 
-<section id="gallery" class="wrap section">
-  <h2 class="display">Gallery</h2>
-  <div class="gallery">
-    {% for g in gallery %}
-    <figure class="{{ 'wide' if g.wide }}">
-      <img src="static/images/{{ g.image }}" alt="{{ g.caption }}" loading="lazy">
-      <figcaption>{{ g.caption | md }}</figcaption>
-    </figure>
-    {% endfor %}
-  </div>
-</section>
-
 <section id="news" class="wrap section">
   <div class="section-head">
     <h2 class="display">Lab News</h2>
@@ -131,10 +119,22 @@
 
 <section class="wrap section">
   <div class="lab-life">
-    <h2 class="display">Lab Life</h2>
+    <h2 class="display">Lab Photos</h2>
     <div class="lab-life-grid">
       {% for img in site.images.lab_life %}{{ picture(img, "Lab photo", "life") }}{% endfor %}
     </div>
+  </div>
+</section>
+
+<section id="gallery" class="wrap section">
+  <h2 class="display">Gallery</h2>
+  <div class="gallery">
+    {% for g in gallery %}
+    <figure class="{{ 'wide' if g.wide }}">
+      <img src="static/images/{{ g.image }}" alt="{{ g.caption }}" loading="lazy">
+      <figcaption>{{ g.caption | md }}</figcaption>
+    </figure>
+    {% endfor %}
   </div>
 </section>
 
