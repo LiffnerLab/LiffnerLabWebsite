@@ -224,3 +224,7 @@ main { text-align: center; }
 .nav-mobile[open] summary span:first-child { transform: translateY(5.75px) rotate(45deg); }
 .nav-mobile[open] summary span:last-child { transform: translateY(-5.75px) rotate(-45deg); }
 body:has(.nav-mobile[open]) { overflow: hidden; }
+
+/* Funder logos */
+img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
+.funders { align-items: center; gap: 20px 28px; }

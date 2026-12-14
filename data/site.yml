@@ -25,11 +25,13 @@ acknowledgement: We acknowledge the Kaurna people, the Traditional Custodians of
 # Funder logos for the footer. Put logo files in static/images/ and set image: to the file name.
 funders:
   - name: Australian Research Council
-    image: ""
-  - name: Adelaide University
-    image: ""
+    image: funder-arc.png
   - name: National Health and Medical Research Council
-    image: ""
+    image: funder-nhmrc.png
+  - name: Australia & Pacific Science Foundation
+    image: funder-apsf.png
+  - name: Adelaide University
+    image: funder-adelaide.png
 
 # Home page images (put files in static/images/, videos in static/video/). Leave blank to show a placeholder.
 # Videos (.mp4) play silently on a loop; add a .jpg with the same name in static/video/ as the still frame.
