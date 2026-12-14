@@ -244,3 +244,11 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .team { display: flex; flex-wrap: wrap; justify-content: center; }
 .team .member { flex: 0 1 220px; }
 #team .display.small { margin-top: 80px; }
+
+/* Show whole images: natural shapes instead of fixed-ratio crops */
+.theme-img { height: auto; max-height: 420px; object-fit: contain; align-self: flex-start; }
+.news-img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.gallery { display: block; columns: 3 260px; column-gap: 28px; }
+.gallery figure, .gallery figure.wide { break-inside: avoid; margin: 0 0 28px; display: block; }
+.gallery img, .gallery figure.wide img { aspect-ratio: auto; height: auto; object-fit: contain; }
+@media (max-width: 720px) { .gallery { columns: 1; } .gallery figure.wide img { aspect-ratio: auto; } }
