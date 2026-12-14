@@ -4,6 +4,12 @@
 #   url:   optional link for the headline
 #   image: optional file in static/images/
 
+- date: December 2026
+  title: ARC Linkage Project on toxic *Karenia* algal blooms
+  url: https://www.uts.edu.au/news/2026/12/5-2-million-for-uts-industry-partnerships-to-drive-real-world-impact
+  text: Ben is a chief investigator on a new $690,987 ARC Linkage Project led by Professor Shauna Murray at UTS. The three-year project will study *Karenia cristata*, the brevetoxin-producing alga behind South Australia's harmful algal bloom, including its distribution, seasonality, nutrient needs, toxicity and genomics. Partners are SA PIRSA, NSW DPIRD, WA DWER and the Australian Genome Research Facility.
+  image: news-karenia-linkage.jpg
+
 - date: Call for papers · closes 15 March 2027
   title: "Research Topic: Expansion Microscopy in Parasitology"
   url: https://www.frontiersin.org/research-topics/85109/expansion-microscopy-in-parasitology-exploring-parasite-structure-function-and-host-interactions
