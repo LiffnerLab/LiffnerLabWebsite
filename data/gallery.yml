@@ -26,19 +26,17 @@
 - image: gallery-dividing-parasite.jpg
   caption: Parasite nuclei (cyan) during division
 - image: gallery-parasite-microtubules.jpg
-  caption: Expanded parasite with microtubules (magenta) and nucleus (blue)
+  caption: An expanded free-living protist harvested from seawater
 - image: salivary-gland-sporozoites.mp4
   caption: Flying through sporozoites inside an expanded mosquito salivary gland
 - image: gallery-mosquito-tissues-colour.jpg
   caption: "Expanded mosquito salivary gland: BODIPY (magenta), WGA (yellow) and DNA (cyan)"
 - image: gallery-oocyst-sporozoites-30um.jpg
   caption: Sporozoites forming inside an expanded oocyst
-- image: gallery-tick.jpg
-  caption: A whole expanded tick
 - image: gallery-schizont-ring.jpg
   caption: Daughter nuclei arranged around a *Plasmodium* schizont
 - image: gallery-dividing-nuclei.jpg
-  caption: Dividing *Plasmodium* nuclei and their microtubules
+  caption: A *Plasmodium* schizont undergoing cytokinesis, with its basal complex (magenta)
 - image: gallery-segmenter.jpg
   caption: A segmenting *Plasmodium* schizont
 - image: gallery-karenia-cell.jpg
