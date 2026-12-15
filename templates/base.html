@@ -66,5 +66,21 @@
     a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
   });
 </script>
+<script>
+document.querySelectorAll('.member.has-bio').forEach(function (m) {
+  function toggle(e) {
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    if (e.type === 'keydown') e.preventDefault();
+    var open = !m.classList.contains('open');
+    document.querySelectorAll('.member.open').forEach(function (o) { o.classList.remove('open'); o.setAttribute('aria-expanded', 'false'); });
+    if (open) { m.classList.add('open'); m.setAttribute('aria-expanded', 'true'); }
+  }
+  m.addEventListener('click', toggle);
+  m.addEventListener('keydown', toggle);
+});
+document.addEventListener('click', function (e) {
+  if (!e.target.closest('.member.has-bio')) document.querySelectorAll('.member.open').forEach(function (o) { o.classList.remove('open'); o.setAttribute('aria-expanded', 'false'); });
+});
+</script>
 </body>
 </html>

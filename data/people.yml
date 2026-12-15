@@ -1,22 +1,27 @@
 # Lab members. Put photos in static/images/ and set photo: to the file name.
 # Order here is the order on the page.
 
-members:
+members:   # bio: shown when you hover over or tap a person
   - name: Benjamin Liffner
     role: Team Leader
     photo: team-ben.jpg
+    bio: "Ben leads the lab. He uses expansion microscopy to study how apicomplexan parasites build and divide their cells, from *Plasmodium* in blood and mosquitoes to *Cryptosporidium*. Before starting the lab at Adelaide University in 2024, he was a postdoc with Sabrina Absalon at Indiana University School of Medicine."
   - name: Joe van den Bergh
     role: PhD Student
     photo: team-joe.jpg
+    bio: "Joe is a PhD student developing expansion microscopy for whole arthropods, so parasites can be imaged inside intact mosquitoes and ticks."
   - name: Joyeeta Nath Purkayastha
     role: PhD Student
     photo: team-joyeeta.jpg
+    bio: "Joyeeta is a PhD student in the lab. In 2026 she won the best lightning talk at the Adelaide Protein Group's Proteins in the Pub."
   - name: Mehek Pattani
     role: MRes Student (from 2027)
     photo: team-mehek.jpg
+    bio: "Mehek joins the lab as an MRes student in 2027."
   - name: Toni Fathoni
     role: Lab Manager
     photo: team-toni.jpg
+    bio: "Toni is the lab manager. His PhD work, published in *PNAS*, showed that thiamine pyrophosphokinase is essential for sporozoite formation in mosquitoes."
 
 # Current summer scholarship students (listed by name only, no photos)
 summer:

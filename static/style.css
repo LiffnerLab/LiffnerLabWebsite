@@ -403,3 +403,19 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
   .wrap { padding-left: 24px; padding-right: 24px; }
   .site-header.wrap { padding-left: 16px; padding-right: 16px; }
 }
+
+/* Team bios: hover (desktop) or tap to open */
+.member.has-bio { position: relative; cursor: pointer; }
+.member.has-bio:focus-visible { outline: 2px solid var(--ink, #111); outline-offset: 6px; border-radius: 12px; }
+.bio-card { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); width: 340px; margin-top: 14px; z-index: 30;
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+  text-align: center; font-size: 17px; line-height: 1.55; cursor: auto; }
+.bio-card p { margin: 0; }
+.bio-card::before { content: ""; position: absolute; top: -8px; left: 50%; width: 14px; height: 14px; background: var(--card);
+  border-left: 1px solid var(--line); border-top: 1px solid var(--line); transform: translateX(-50%) rotate(45deg); }
+.member.open .bio-card { display: block; }
+@media (hover: hover) and (min-width: 901px) { .member.has-bio:hover .bio-card, .member.has-bio:focus-within .bio-card { display: block; } }
+@media (max-width: 820px) {
+  .bio-card { position: static; transform: none; width: auto; max-width: 320px; margin: 14px auto 0; }
+}
+@media (max-width: 820px) { .bio-card { position: relative; } }

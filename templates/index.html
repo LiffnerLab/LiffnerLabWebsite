@@ -106,10 +106,11 @@
   <h2 class="display">Current members</h2>
   <div class="team">
     {% for m in people.members %}
-    <div class="member">
+    <div class="member{% if m.bio %} has-bio{% endif %}"{% if m.bio %} tabindex="0" role="button" aria-expanded="false"{% endif %}>
       {{ picture(m.photo, m.name, "avatar") }}
       <div class="member-name">{{ m.name }}</div>
       <div class="member-role">{{ m.role }}</div>
+      {% if m.bio %}<div class="bio-card"><p>{{ m.bio | md }}</p></div>{% endif %}
     </div>
     {% endfor %}
   </div>
