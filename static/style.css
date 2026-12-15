@@ -252,3 +252,19 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .gallery figure, .gallery figure.wide { break-inside: avoid; margin: 0 0 28px; display: block; }
 .gallery img, .gallery figure.wide img { aspect-ratio: auto; height: auto; object-fit: contain; }
 @media (max-width: 720px) { .gallery { columns: 1; } .gallery figure.wide img { aspect-ratio: auto; } }
+
+/* Black band: three equal circles */
+.band-grid { gap: 40px; align-items: flex-start; }
+.band-left { flex: 0 1 auto; }
+.band-right { flex: 0 1 auto; padding-top: 60px; }
+.circles { gap: 40px; flex-wrap: nowrap; }
+.circle, .collage { width: 250px; height: 250px; max-width: none; aspect-ratio: 1 / 1; }
+.band-right .pill { margin-top: -30px; }
+@media (max-width: 900px) {
+  .band-grid { flex-direction: column; align-items: center; gap: 24px; }
+  .band-right { padding-top: 0; }
+  .circles { gap: 20px; }
+  .circle, .collage { width: 150px; height: 150px; }
+  .circles > :nth-child(2) { margin-top: 40px; }
+  .band-right .pill { margin-top: -20px; }
+}
