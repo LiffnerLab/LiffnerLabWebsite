@@ -28,6 +28,9 @@ sections:
       - label: "Generalised U-ExM protocol (our everyday protocol)"
         href: static/protocols/Generalised_U-ExM_Protocol.docx
         type: Word · 50 kB
+      - label: "MoTissU-ExM protocol (mosquito tissues)"
+        href: static/protocols/MoTissU-ExM_protocol.docx
+        type: Word · 279 kB
   - title: Lab manuals
     text: Attendee manuals for the three workshop types. Steps are numbered as sessions, so each manual works with any workshop length.
     files:
