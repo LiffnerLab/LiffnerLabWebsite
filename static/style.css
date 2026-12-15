@@ -449,3 +449,12 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .ws-group { font-size: 28px; font-weight: 600; margin: 40px 0 0; text-align: center; }
 .ws-links .ws-section h3 { font-size: 22px; }
 .ws-links { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); } @media (max-width: 820px) { .ws-links { grid-template-columns: 1fr; } }
+/* Band without labels: just the three circles in a row */
+.band-left, .band-right { gap: 0; }
+@media (min-width: 901px) { .band-grid { gap: 32px; } }
+
+/* Mobile: top bar stays at the top too */
+@media (max-width: 900px) {
+  .site-header { position: sticky; top: 0; z-index: 60; background: var(--cream); padding-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  section[id], div[id] { scroll-margin-top: 72px; }
+}

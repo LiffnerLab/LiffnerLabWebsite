@@ -13,14 +13,12 @@
     <h2>{{ site.mission }}</h2>
     <div class="band-grid">
       <div class="band-left">
-        <a href="#research" class="pill">Parasite Cell Biology</a>
         <div class="circles">
           {% for img in site.images.black_band_circles %}{{ picture(img, "Expanded parasite", "circle") }}{% endfor %}
         </div>
       </div>
       <div class="band-right">
         {{ picture(site.images.expansion_collage, "Collage of expanded parasites and mosquito tissues", "collage") }}
-        <a href="#expansion" class="pill">Expansion Microscopy Resources</a>
       </div>
     </div>
   </div>
