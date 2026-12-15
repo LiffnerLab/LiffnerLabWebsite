@@ -7,8 +7,10 @@
 {% macro news_card(n) -%}
 <article class="news-card">
   {% if n.image %}<img src="static/images/{{ n.image }}" alt="" class="news-img" loading="lazy">{% endif %}
+  <div class="news-body">
   <p class="news-date">{{ n.date }}</p>
   <h3>{% if n.url %}<a href="{{ n.url }}">{{ n.title | md }}</a>{% else %}{{ n.title | md }}{% endif %}</h3>
   <p>{{ n.text | md }}</p>
+  </div>
 </article>
 {%- endmacro %}

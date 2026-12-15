@@ -268,3 +268,16 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
   .circles > :nth-child(2) { margin-top: 40px; }
   .band-right .pill { margin-top: -20px; }
 }
+
+/* News: one item after another */
+.news-grid, .panel-sage .news-grid { display: flex; flex-direction: column; gap: 0; max-width: 980px; margin: 0 auto; }
+.news-card { display: grid; grid-template-columns: 340px 1fr; gap: 36px; align-items: center; padding: 32px 0; border-top: 1px solid var(--line); text-align: left; }
+.news-card:first-child { border-top: 0; padding-top: 8px; }
+.news-card:not(:has(.news-img)) { grid-template-columns: 1fr; }
+.news-card .news-img { margin: 0; max-height: 300px; width: 100%; object-fit: contain; border-radius: 24px; background: transparent; }
+.panel-sage .news-card { border-color: rgba(0,0,0,0.12); }
+@media (max-width: 800px) {
+  .news-card { grid-template-columns: 1fr; gap: 16px; text-align: center; }
+  .news-card .news-img { max-height: none; }
+}
+.news-card .news-img { width: auto; max-width: 100%; height: auto; justify-self: center; }
