@@ -458,3 +458,8 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
   .site-header { position: sticky; top: 0; z-index: 60; background: var(--cream); padding-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
   section[id], div[id] { scroll-margin-top: 72px; }
 }
+/* Bigger circles in the black band */
+@media (min-width: 1300px) { .circle, .collage { width: 320px; height: 320px; } .band-grid, .circles { gap: 40px; } }
+@media (min-width: 1100px) and (max-width: 1299px) { .circle, .collage { width: 290px; height: 290px; } }
+@media (min-width: 901px) and (max-width: 1099px) { .circle, .collage { width: 250px; height: 250px; } .band-grid { flex-wrap: wrap; justify-content: center; } }
+@media (max-width: 900px) { .circle, .collage { width: 158px; height: 158px; } .circles { gap: 20px; } .band-grid { gap: 20px; } }
