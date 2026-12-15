@@ -19,12 +19,15 @@ sections:
       - label: "Teaching slides"
         file: 01_Teaching_slides/ExM_Workshop_Teaching_Slides.pptx
         type: PowerPoint · 51 MB
-  - title: Protocol
-    text: The full U-ExM protocol for monolayer cells, sample agnostic, with diagrams, bench photos, dilution tables and troubleshooting.
+  - title: Protocols
+    text: The full U-ExM protocol for monolayer cells, sample agnostic, with diagrams, bench photos, dilution tables and troubleshooting. Also here is the generalised protocol our lab uses for everyday U-ExM experiments.
     files:
       - label: "U-ExM full protocol (monolayer cells)"
         file: 02_Protocol/U-ExM_full_protocol_monolayer_cells.docx
         type: Word · 918 kB
+      - label: "Generalised U-ExM protocol (our everyday protocol)"
+        href: static/protocols/Generalised_U-ExM_Protocol.docx
+        type: Word · 50 kB
   - title: Lab manuals
     text: Attendee manuals for the three workshop types. Steps are numbered as sessions, so each manual works with any workshop length.
     files:

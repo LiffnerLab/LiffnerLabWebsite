@@ -28,7 +28,7 @@
       <p>{{ s.text | md }}</p>
       <ul class="ws-files">
         {% for f in s.files %}
-        <li><a href="static/workshop/ExM_Workshop_Resources/{{ f.file }}" download>{{ f.label }}</a> <span class="ws-type">{{ f.type }}</span></li>
+        <li><a href="{{ f.href if f.href else 'static/workshop/ExM_Workshop_Resources/' ~ f.file }}" download>{{ f.label }}</a> <span class="ws-type">{{ f.type }}</span></li>
         {% endfor %}
       </ul>
     </div>

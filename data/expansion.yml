@@ -15,9 +15,9 @@ resources:
   - title: Run your own ExM workshop
     url: workshop.html
     text: Slides, protocol, lab manuals, run sheets, safety and advertising templates for running a hands-on U-ExM workshop.
-  - title: ExM Protocols
-    url: ""
-    text: "[Links to protocols.io versions of our U-ExM and MAGNIFY protocols]"
+  - title: Our everyday U-ExM protocol
+    url: static/protocols/Generalised_U-ExM_Protocol.docx
+    text: The generalised U-ExM protocol we use for day-to-day experiments, with reagents, recipes, staining dilutions and gel freezing (Word, by Ben Liffner, Sabrina Absalon and James Blauwkamp).
   - title: Technical Reports
     url: ""
     text: Head-to-head reagent and method comparisons. Coming soon.
