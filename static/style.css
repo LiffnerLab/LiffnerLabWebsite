@@ -355,3 +355,8 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 /* Hero image: whole oocysts visible */
 .hero-bg { background: var(--cream) url("images/hero-oocysts.jpg") center / contain no-repeat; }
 @media (max-width: 820px) { .hero-bg { background-size: auto 100%; } }
+/* Funding: one centred row */
+.footer-grid > .funding-block { flex: 1 1 100%; text-align: center; }
+.funding-block h3 { text-align: center; }
+.funding-block .funders { justify-content: center; flex-wrap: nowrap; gap: 40px; }
+@media (max-width: 820px) { .funding-block .funders { flex-wrap: wrap; gap: 20px 28px; } }
