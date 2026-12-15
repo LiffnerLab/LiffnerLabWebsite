@@ -19,9 +19,6 @@
 - image: gallery-oocyst-wide.jpg
   caption: Sporozoites throughout an expanded tissue
   wide: true
-- image: gallery-tissue-blue.jpg
-  caption: Expanded mosquito tissue
-  wide: false
 - image: gallery-sporozoite.jpg
   caption: An expanded sporozoite
 - image: gallery-oocyst-pink.jpg
@@ -35,7 +32,7 @@
 - image: gallery-salivary-gland-midgut.jpg
   caption: Expanded mosquito salivary gland and midgut
 - image: gallery-mosquito-tissues-colour.jpg
-  caption: Expanded mosquito tissues, colour-coded by depth
+  caption: "Expanded mosquito salivary gland: BODIPY (magenta), WGA (yellow) and DNA (cyan)"
 - image: gallery-oocyst-sporozoites-30um.jpg
   caption: Sporozoites forming inside an expanded oocyst
 - image: gallery-tick.jpg
