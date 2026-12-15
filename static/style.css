@@ -421,3 +421,5 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 @media (max-width: 820px) { .bio-card { position: relative; } }
 @media (max-width: 820px) { .bio-card { position: relative; top: auto; left: auto; transform: none; } }
 @media (max-width: 820px) { .team .member { flex: 0 1 100%; } .bio-card { max-width: 340px; } }
+#research { padding-top: 112px; }
+@media (max-width: 820px) { #research { padding-top: 88px; } }
