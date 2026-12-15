@@ -360,3 +360,9 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .funding-block h3 { text-align: center; }
 .funding-block .funders { justify-content: center; flex-wrap: nowrap; gap: 40px; }
 @media (max-width: 820px) { .funding-block .funders { flex-wrap: wrap; gap: 20px 28px; } }
+/* Desktop footer: address and funding on one line */
+@media (min-width: 901px) {
+  .footer-grid { align-items: center; }
+  .footer-grid > .funding-block { flex: 1 1 auto; }
+  .funding-block .funders { gap: 32px; }
+}
