@@ -1,0 +1,39 @@
+# Other ExM resources page (resources.html): community links, in groups.
+intro: Training, protocols and tools from the wider expansion microscopy community that we find useful.
+links:
+  - group: Training and services
+    items:
+      - title: GenExM, Geneva Expansion Microscopy Facility
+        url: https://www.unige.ch/genexm/about-genexm
+        text: A U-ExM service and training facility at the University of Geneva, built on the Guichard–Hamel lab's decade of U-ExM work, with protocols validated on cells, tissues, biopsies and organoids.
+      - title: Guichard–Hamel lab, expansion microscopy
+        url: https://mocel.unige.ch/research-groups/guichard-hamel/expansion-microscopy
+        text: The lab that developed U-ExM, with pages on its developments and applications, protocols, workshops and antibodies.
+      - title: Guichard–Hamel U-ExM workshops
+        url: https://mocel.unige.ch/research-groups/guichard-hamel/expansion-microscopy/exm-workshops
+        text: The hands-on workshops they have run in Geneva and at EMBL, with a link to the next course.
+      - title: "EMBO Practical Course: Ultrastructure expansion microscopy, from cells to tissue"
+        url: https://www.embl.org/about/info/course-and-conference-office/events/uex26-01/
+        text: A week-long hands-on U-ExM course at EMBL Heidelberg covering cells, tissue and cryo-sections.
+  - group: Protocols
+    items:
+      - title: U-ExM / Cryo-ExM / iU-ExM course protocol
+        url: https://mocel.unige.ch/download_file/force/1020/791
+        text: The Guichard–Hamel lab's step-by-step protocol written for the EMBL and EMBO courses (PDF).
+      - title: U-ExM of diverse samples
+        url: https://dx.doi.org/10.17504/protocols.io.261gee4qwg47/v1
+        text: Mikus, Dudin & Dey (2025), protocols.io. A general U-ExM starting point for new specimen types, with a list of antibodies.
+      - title: Expansion microscopy for beginners
+        url: https://doi.org/10.1002/cpns.96
+        text: Zhang et al. (2020), *Current Protocols*. A classroom-friendly ExM protocol for imaging microtubules in HeLa cells.
+      - title: TissUExM
+        url: https://doi.org/10.1016/j.xpro.2023.102257
+        text: "*STAR Protocols* (2023). U-ExM of whole zebrafish larvae and mouse embryos, including embedding, denaturation and gel handling."
+  - group: Analysis and reading
+    items:
+      - title: GelMap
+        url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10555834
+        text: A fluorescent grid built into the gel to measure the local expansion factor and correct deformations, without needing pre-expansion images.
+      - title: "Expanding boundaries: a cell biologist's guide to expansion microscopy"
+        url: https://doi.org/10.1242/jcs.260765
+        text: Hümpfer, Thielhorn & Ewers (2024), *Journal of Cell Science*. A practical review of how ExM works and how to choose a method.

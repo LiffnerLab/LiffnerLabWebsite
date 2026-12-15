@@ -46,23 +46,9 @@
     {% endfor %}
   </div>
 
-  {% if workshop.links %}
-  <h2 class="display small ws-h" id="other-resources">Other expansion microscopy resources</h2>
-  <p class="lead">Training, protocols and tools from the wider expansion microscopy community.</p>
-  {% for g in workshop.links %}
-  <h3 class="ws-group">{{ g.group }}</h3>
-  <div class="ws-sections ws-links">
-    {% for l in g['items'] %}
-    <div class="ws-section">
-      <h3><a href="{{ l.url }}">{{ l.title | md }}</a></h3>
-      <p>{{ l.text | md }}</p>
-    </div>
-    {% endfor %}
-  </div>
-  {% endfor %}
-  {% endif %}
 
-  <p class="ws-contact">Questions about running a workshop? <a href="mailto:{{ site.email }}">Get in touch</a>.</p>
+
+  <p class="ws-contact">Looking for more? See our list of <a href="resources.html">other expansion microscopy resources</a>. Questions about running a workshop? <a href="mailto:{{ site.email }}">Get in touch</a>.</p>
 </section>
 <div class="section"></div>
 {% endblock %}

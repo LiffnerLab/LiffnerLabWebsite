@@ -16,7 +16,7 @@ resources:
     url: static/protocols/Generalised_U-ExM_Protocol.docx
     text: The generalised U-ExM protocol we use for day-to-day experiments, with reagents, recipes, staining dilutions and gel freezing (Word, by Ben Liffner, Sabrina Absalon and James Blauwkamp).
   - title: Other ExM resources
-    url: workshop.html#other-resources
+    url: resources.html
     text: Training, protocols and analysis tools from the wider expansion microscopy community, including GenExM and the Guichard–Hamel lab.
   - title: Technical Reports
     url: ""

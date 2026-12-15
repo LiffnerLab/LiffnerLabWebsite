@@ -134,6 +134,7 @@ def main():
     env.filters["authors"] = format_authors
     ctx = dict(
         workshop=load("workshop.yml") or {},
+        resources=load("resources.yml") or {},
         site=site,
         research=load("research.yml") or [],
         expansion=load("expansion.yml") or {},
@@ -155,7 +156,7 @@ def main():
     if kit.exists():
         import shutil as _sh
         _sh.make_archive(str(OUT / "static" / "workshop" / "ExM_Workshop_Resources"), "zip", root_dir=kit.parent, base_dir=kit.name)
-    for page in ["index.html", "publications.html", "news.html", "workshop.html"]:
+    for page in ["index.html", "publications.html", "news.html", "workshop.html", "resources.html"]:
         (OUT / page).write_text(env.get_template(page).render(**ctx, page=page), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     cname = ROOT / "CNAME"

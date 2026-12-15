@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Other ExM resources · {{ site.lab_name }}{% endblock %}
+{% block content %}
+<section class="wrap section page-top workshop">
+  <h1 class="display">Other expansion microscopy resources</h1>
+  <p class="lead">{{ resources.intro | md }}</p>
+  {% for g in resources.links %}
+  <h2 class="ws-group">{{ g.group }}</h2>
+  <div class="ws-sections ws-links">
+    {% for l in g['items'] %}
+    <div class="ws-section">
+      <h3><a href="{{ l.url }}">{{ l.title | md }}</a></h3>
+      <p>{{ l.text | md }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  <p class="ws-contact">Running your own workshop? Our <a href="workshop.html">workshop kit</a> has slides, protocols, run sheets and templates.</p>
+</section>
+<div class="section"></div>
+{% endblock %}
