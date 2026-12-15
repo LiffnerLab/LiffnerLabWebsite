@@ -3,12 +3,9 @@
 intro: Expansion microscopy physically enlarges fixed cells in a swellable gel, so a standard confocal can resolve structures once only visible by electron microscopy. We run U-ExM (~4×) and MAGNIFY (~10×), and share what we learn.
 
 resources:
-  - title: U-ExM Atlas of *Plasmodium falciparum*
-    url: https://doi.org/10.7554/eLife.88088
-    text: Intraerythrocytic development, imaged and shared openly.
-  - title: MoTissU-ExM
-    url: https://doi.org/10.1186/s44330-024-00013-4
-    text: Expansion of mosquito tissues together with their parasites.
+  - title: MoTissU-ExM protocol
+    url: https://bmcmethods.biomedcentral.com/articles/10.1186/s44330-024-00013-4#MOESM1
+    text: Our step-by-step protocol for expanding mosquito tissues with their parasites, with imaging tips, troubleshooting and an FAQ (Supplementary Information of the *BMC Methods* paper).
   - title: Expansion Microscopy in Parasitology
     url: https://www.frontiersin.org/research-topics/85109/expansion-microscopy-in-parasitology-exploring-parasite-structure-function-and-host-interactions
     text: Our *Frontiers in Parasitology* Research Topic, open for submissions until 15 March 2027.
