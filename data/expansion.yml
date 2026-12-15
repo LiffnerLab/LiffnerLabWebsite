@@ -12,6 +12,9 @@ resources:
   - title: Expansion Microscopy in Parasitology
     url: https://www.frontiersin.org/research-topics/85109/expansion-microscopy-in-parasitology-exploring-parasite-structure-function-and-host-interactions
     text: Our *Frontiers in Parasitology* Research Topic, open for submissions until 15 March 2027.
+  - title: Run your own ExM workshop
+    url: workshop.html
+    text: Slides, protocol, lab manuals, run sheets, safety and advertising templates for running a hands-on U-ExM workshop.
   - title: ExM Protocols
     url: ""
     text: "[Links to protocols.io versions of our U-ExM and MAGNIFY protocols]"

@@ -1,0 +1,104 @@
+# "Run your own ExM workshop" page (workshop.html). Files live in static/workshop/ExM_Workshop_Resources/.
+# The whole folder is zipped automatically when the site is built.
+
+intro: >-
+  Everything you need to run a hands-on ultrastructure expansion microscopy (U-ExM) workshop for 10–20 people
+  at your own institution: teaching slides, a full protocol, attendee lab manuals, day-by-day run sheets,
+  a safety template, advertising materials and an organiser workbook. Text in [square brackets] is a placeholder
+  for you to fill in. Free to use and adapt for teaching; please credit the Liffner Lab and the slide contributors.
+
+formats:
+  - {name: "Dye-only", days: "2, 3 or 4 days", manual: "A", what: "NHS ester and DNA dye staining. The quickest route from sample to image, and the easiest to run."}
+  - {name: "Antibody", days: "3 or 4 days", manual: "B", what: "Primary and secondary antibodies plus NHS ester and DNA dye. Needs at least three days because anchoring and the primary both run overnight."}
+  - {name: "Gels-only", days: "2, 3 or 4 days", manual: "C", what: "Attendees cast, expand, shrink and mount gels, then image stained gels you prepare in advance. Teaches the handling skills without the staining time."}
+
+sections:
+  - title: Teaching slides
+    text: A 213-slide teaching deck with presenter notes written so anyone can present it, from what expansion microscopy is to how the chemistry and the main variants work.
+    files:
+      - label: "Teaching slides"
+        file: 01_Teaching_slides/ExM_Workshop_Teaching_Slides.pptx
+        type: PowerPoint · 51 MB
+  - title: Protocol
+    text: The full U-ExM protocol for monolayer cells, sample agnostic, with diagrams, bench photos, dilution tables and troubleshooting.
+    files:
+      - label: "U-ExM full protocol (monolayer cells)"
+        file: 02_Protocol/U-ExM_full_protocol_monolayer_cells.docx
+        type: Word · 918 kB
+  - title: Lab manuals
+    text: Attendee manuals for the three workshop types. Steps are numbered as sessions, so each manual works with any workshop length.
+    files:
+      - label: "Manual A: dye-only staining"
+        file: 03_Lab_manuals/Lab_manual_A_dye-only_staining.docx
+        type: Word · 911 kB
+      - label: "Manual B: antibody staining"
+        file: 03_Lab_manuals/Lab_manual_B_antibody_staining.docx
+        type: Word · 912 kB
+      - label: "Manual C: gels only"
+        file: 03_Lab_manuals/Lab_manual_C_gels_only.docx
+        type: Word · 912 kB
+  - title: Run sheets
+    text: Start with the overview, which covers choosing a format, staffing, equipment, a preparation timeline and reagent quantities. Then pick the timetable for your format.
+    files:
+      - label: "Overview and preparation"
+        file: 04_Run_sheets/00_Overview_and_preparation.docx
+        type: Word · 9 kB
+      - label: "Dye-only, 2 days"
+        file: 04_Run_sheets/01_Dye-only_2_days.docx
+        type: Word · 7 kB
+      - label: "Dye-only, 3 days"
+        file: 04_Run_sheets/02_Dye-only_3_days.docx
+        type: Word · 8 kB
+      - label: "Dye-only, 4 days"
+        file: 04_Run_sheets/03_Dye-only_4_days.docx
+        type: Word · 8 kB
+      - label: "Antibody, 3 days"
+        file: 04_Run_sheets/04_Antibody_3_days.docx
+        type: Word · 8 kB
+      - label: "Antibody, 4 days"
+        file: 04_Run_sheets/05_Antibody_4_days.docx
+        type: Word · 8 kB
+      - label: "Gels-only, 2 days"
+        file: 04_Run_sheets/06_Gels-only_2_days.docx
+        type: Word · 7 kB
+      - label: "Gels-only, 3 days"
+        file: 04_Run_sheets/07_Gels-only_3_days.docx
+        type: Word · 8 kB
+      - label: "Gels-only, 4 days"
+        file: 04_Run_sheets/08_Gels-only_4_days.docx
+        type: Word · 8 kB
+  - title: Safety
+    text: A template standard operating procedure and risk assessment, with an attendee declaration. Check every hazard statement against your own suppliers' safety data sheets.
+    files:
+      - label: "SOP and risk assessment"
+        file: 05_Safety_SOP_and_risk_assessment/SOP_and_risk_assessment.docx
+        type: Word · 12 kB
+  - title: Advertising and recruitment
+    text: A core description, announcement email, social media posts, an expression of interest form, a selection rubric and outcome emails, plus an editable A4 flyer.
+    files:
+      - label: "Advertising and recruitment kit"
+        file: 06_Advertising_and_recruitment/Advertising_and_recruitment_kit.docx
+        type: Word · 11 kB
+      - label: "A4 flyer template"
+        file: 06_Advertising_and_recruitment/A4_flyer_template.pdf
+        type: PDF · 33 kB
+      - label: "A4 flyer template"
+        file: 06_Advertising_and_recruitment/A4_flyer_template.png
+        type: PNG image · 397 kB
+  - title: Organisation
+    text: An Excel workbook with a task tracker (owners and due dates counted back from your start date), a progress dashboard, team list, applicant scoring, registration, daily sign-in sheet and budget.
+    files:
+      - label: "Workshop organiser workbook"
+        file: 07_Organisation/ExM_Workshop_Organiser.xlsx
+        type: Excel · 39 kB
+
+figures:
+  - {file: 08_Figures/Diagram_1_workflow.png, caption: "The U-ExM workflow from fixation to imaging, with the gel diameter at each stage", wide: true}
+  - {file: 08_Figures/Diagram_3_gel_sizes.png, caption: "Gel sizes through expansion, shrinking for staining and re-expansion, drawn to scale", wide: true}
+  - {file: 08_Figures/Diagram_2_gelation_setup.png, caption: "Setting up gelation on Parafilm over ice", wide: true}
+  - {file: 08_Figures/Diagram_4_mounting.png, caption: "Mounting an expanded gel, cells down, on a coated glass-bottom dish", wide: true}
+  - {file: 08_Figures/Photos_1_gelation.jpg, caption: "Gelation at the bench", wide: true}
+  - {file: 08_Figures/Photos_2_denaturation.jpg, caption: "Moving gels for denaturation", wide: true}
+  - {file: 08_Figures/Photos_3_expansion.jpg, caption: "Expanding, measuring and cutting gels", wide: true}
+  - {file: 08_Figures/Photo_4_mounted_gel.jpg, caption: "A mounted gel"}
+  - {file: 08_Figures/Photo_5_Parafilm_side.jpg, caption: "The textured face of a gel that touched the Parafilm"}

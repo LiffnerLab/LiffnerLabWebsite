@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Run your own ExM workshop · {{ site.lab_name }}{% endblock %}
+{% block content %}
+<section class="wrap section page-top workshop">
+  <h1 class="display">Run your own expansion microscopy workshop</h1>
+  <p class="lead">{{ workshop.intro | md }}</p>
+  <p class="ws-download"><a class="btn" href="static/workshop/ExM_Workshop_Resources.zip">Download the whole kit (.zip, about 55 MB)</a></p>
+
+  <div class="panel panel-apricot ws-formats">
+    <h2 class="panel-title">Choose a format</h2>
+    <p>Pick the staining type first, then the length. Longer formats add lectures, fixation and anchoring, more microscope time, experimental design and participant presentations; the wet-lab work stays the same.</p>
+    <div class="ws-format-grid">
+      {% for f in workshop.formats %}
+      <div class="dataset">
+        <div class="dataset-title">{{ f.name }}</div>
+        <p class="ws-meta">{{ f.days }} · Lab manual {{ f.manual }}</p>
+        <p>{{ f.what | md }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <h2 class="display small ws-h">The materials</h2>
+  <div class="ws-sections">
+    {% for s in workshop.sections %}
+    <div class="ws-section">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.text | md }}</p>
+      <ul class="ws-files">
+        {% for f in s.files %}
+        <li><a href="static/workshop/ExM_Workshop_Resources/{{ f.file }}" download>{{ f.label }}</a> <span class="ws-type">{{ f.type }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+
+  <h2 class="display small ws-h">Figures</h2>
+  <p class="lead">Diagrams and bench photos from the protocol and lab manuals, free to reuse in your own slides and handouts.</p>
+  <div class="ws-figures">
+    {% for g in workshop.figures %}
+    <figure class="{{ 'wide' if g.wide }}">
+      <a href="static/workshop/ExM_Workshop_Resources/{{ g.file }}"><img src="static/workshop/ExM_Workshop_Resources/{{ g.file }}" alt="{{ g.caption }}" loading="lazy"></a>
+      <figcaption>{{ g.caption }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+
+  <p class="ws-contact">Questions about running a workshop? <a href="mailto:{{ site.email }}">Get in touch</a>.</p>
+</section>
+<div class="section"></div>
+{% endblock %}
