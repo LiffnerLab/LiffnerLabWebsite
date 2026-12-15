@@ -4,19 +4,19 @@
 members:
   - name: Benjamin Liffner
     role: Team Leader
-    photo: ""
+    photo: team-ben.jpg
   - name: Toni Fathoni
     role: Lab Manager
-    photo: ""
+    photo: team-toni.jpg
   - name: Joe van den Bergh
     role: PhD Student
-    photo: ""
+    photo: team-joe.jpg
   - name: Joyeeta Nath Purkayastha
     role: PhD Student
-    photo: ""
+    photo: team-joyeeta.jpg
   - name: Mehek Pattani
     role: MRes Student (from 2027)
-    photo: ""
+    photo: team-mehek.jpg
 
 # Current summer scholarship students (listed by name only, no photos)
 summer:

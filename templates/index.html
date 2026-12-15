@@ -139,7 +139,7 @@
   <div class="gallery">
     {% for g in gallery %}
     <figure class="{{ 'wide' if g.wide }}">
-      <img src="static/images/{{ g.image }}" alt="{{ g.caption }}" loading="lazy">
+      {{ picture(g.image, g.caption | replace("*", ""), "gallery-media") }}
       <figcaption>{{ g.caption | md }}</figcaption>
     </figure>
     {% endfor %}

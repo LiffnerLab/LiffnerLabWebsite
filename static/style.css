@@ -281,3 +281,4 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
   .news-card .news-img { max-height: none; }
 }
 .news-card .news-img { width: auto; max-width: 100%; height: auto; justify-self: center; }
+.gallery .gallery-media { width: 100%; height: auto; display: block; border-radius: 28px; background: #000; }
