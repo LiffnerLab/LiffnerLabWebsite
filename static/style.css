@@ -398,3 +398,8 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 @media (max-width: 820px) {
   .hero-bg { background-image: url("images/hero-oocyst-mobile.jpg"); background-size: contain; background-position: center; }
 }
+/* Mobile: narrower side margins, header near the edges */
+@media (max-width: 820px) {
+  .wrap { padding-left: 24px; padding-right: 24px; }
+  .site-header.wrap { padding-left: 16px; padding-right: 16px; }
+}
