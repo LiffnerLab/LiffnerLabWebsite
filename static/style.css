@@ -366,3 +366,31 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
   .footer-grid > .funding-block { flex: 1 1 auto; }
   .funding-block .funders { gap: 32px; }
 }
+/* Desktop: labels beside the circles */
+@media (min-width: 901px) {
+  .band-left, .band-right { flex-direction: row; align-items: center; gap: 32px; }
+  .band-right { padding-top: 0; flex: 0 0 auto; width: auto; }
+  .band-grid { align-items: center; justify-content: center; flex-wrap: nowrap; }
+  .band-left { width: auto; }
+}
+@media (min-width: 901px) {
+  .band-left .circles { flex: 0 0 auto; display: flex; flex-wrap: nowrap; }
+  .circles > *, .band-right .collage { flex: 0 0 auto; }
+}
+@media (min-width: 901px) { .band-left { flex: 0 0 auto; } .band-grid { gap: 40px; } }
+@media (min-width: 901px) {
+  .band-left, .band-right { gap: 32px; }
+  .band-grid, .circles { gap: 32px; }
+  .circle, .collage { width: 210px; height: 210px; }
+}
+@media (min-width: 901px) and (max-width: 1299px) {
+  .circle, .collage { width: 160px; height: 160px; }
+}
+@media (min-width: 901px) and (max-width: 1149px) {
+  .band-left, .band-right { flex-direction: column; gap: 24px; }
+  .band-grid { align-items: flex-start; }
+  .band-right { flex-direction: column; }
+}
+.theme-img.plain-corners { border-radius: 28px; }
+/* Black band row: let it use its natural width */
+@media (min-width: 901px) { .band-grid { width: max-content; max-width: 100%; margin-left: auto; margin-right: auto; } }

@@ -20,7 +20,7 @@
       </div>
       <div class="band-right">
         {{ picture(site.images.expansion_collage, "Collage of expanded parasites and mosquito tissues", "collage") }}
-        <a href="#expansion" class="pill">Expansion Microscopy Hub</a>
+        <a href="#expansion" class="pill">Expansion Microscopy Resources</a>
       </div>
     </div>
   </div>
@@ -32,7 +32,7 @@
     {% set corners = ["blob-a", "blob-b", "blob-c", "blob-d"] %}
     {% for t in research %}
     <article class="theme">
-      {{ picture(t.image, t.title | replace("*", ""), "theme-img " ~ corners[loop.index0 % 4] ~ (" fit-contain" if t.fit == "contain" else "")) }}
+      {{ picture(t.image, t.title | replace("*", ""), "theme-img " ~ corners[loop.index0 % 4] ~ (" fit-contain" if t.fit == "contain" else "") ~ (" plain-corners" if t.plain else "")) }}
       <div class="theme-text">
         <h3>{{ t.title | md }}</h3>
         <p>{{ t.text | md }}</p>

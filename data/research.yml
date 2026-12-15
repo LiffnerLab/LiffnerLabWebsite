@@ -4,6 +4,7 @@
 - title: "*Plasmodium* cell biology"
   text: How malaria parasites build rhoptries, the apicoplast and the nucleus as they divide.
   image: research-plasmodium.mp4
+  plain: true   # simple rounded corners instead of the blob shape
 - title: "*Cryptosporidium* cell biology, drugs & vaccines"
   text: Mapping how *Cryptosporidium* organises its cell, screening for new drugs and developing vaccine candidates.
   image: research-cryptosporidium.jpg
