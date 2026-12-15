@@ -10,7 +10,7 @@
   image: research-cryptosporidium.jpg
 - title: Whole-arthropod expansion
   text: Expanding whole mosquitoes to see parasites inside intact host tissues, as featured in [*The Scientist*](https://www.the-scientist.com/whole-mosquito-imaging-offers-a-new-window-into-malaria-parasites-74718).
-  image: mosquito-thorax.jpg
+  image: midgut-oocyst-flythrough.mp4   # z-stack through an infected mosquito midgut with an oocyst
 - title: "*Karenia* cell biology"
   text: The cell biology of toxic, bloom-forming *Karenia* algae.
   image: karenia-flythrough.mp4   # z-stack through an expanded Karenia cristata
