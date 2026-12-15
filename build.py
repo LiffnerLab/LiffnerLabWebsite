@@ -118,6 +118,54 @@ def format_authors(authors, highlight="Liffner", limit=None):
     return Markup(", ".join(parts))
 
 
+
+KINDS = {".docx": "Word", ".xlsx": "Excel", ".pptx": "PowerPoint", ".pdf": "PDF", ".png": "PNG image", ".jpg": "JPEG image", ".zip": "Zip"}
+
+
+def human_size(n):
+    for unit in ["bytes", "kB", "MB", "GB"]:
+        if n < 1000 or unit == "GB":
+            return f"{n:.0f} {unit}" if unit in ("bytes", "kB") or n >= 10 else f"{n:.1f} {unit}"
+        n /= 1000
+
+
+def file_type(path):
+    path = Path(path)
+    kind = KINDS.get(path.suffix.lower(), path.suffix.lstrip(".").upper())
+    return f"{kind} · {human_size(path.stat().st_size)}" if path.exists() else kind
+
+
+def add_workshop_bundles(workshop, kit):
+    """Zip only the files each workshop format needs, and fill in file types and sizes."""
+    import zipfile
+    for stage in workshop.get("stages", []):
+        for sec in stage.get("sections", []):
+            for f in sec.get("files", []):
+                src = OUT / f["href"] if f.get("href") else kit / f["file"]
+                f.setdefault("type", file_type(src))
+    common = workshop.get("bundle_common", [])
+    for fmt in workshop.get("formats", []):
+        if not fmt.get("zip"):
+            continue
+        name = fmt["zip"]
+        dest = OUT / "static" / "workshop" / f"{name}.zip"
+        files = common + fmt.get("bundle", [])
+        readme = (f"EXPANSION MICROSCOPY WORKSHOP: {fmt['name']} version\n\n"
+                  f"Everything specific to running the {fmt['name'].lower()} workshop ({fmt['days']}, lab manual {fmt['manual']}).\n"
+                  "Text in [square brackets] is a placeholder for you to fill in.\n"
+                  "The teaching slides, facilitator resources, advertising kit and organiser workbook are in the full kit:\n"
+                  "https://liffnerlab.github.io/LiffnerLabWebsite/workshop.html\n\n"
+                  "Files:\n" + "\n".join("  " + f for f in files) + "\n")
+        with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
+            z.writestr(f"{name}/README.txt", readme)
+            for f in files:
+                z.write(kit / f, f"{name}/{f}")
+        fmt["zip_href"] = f"static/workshop/{name}.zip"
+        fmt["zip_size"] = human_size(dest.stat().st_size)
+    full = OUT / "static" / "workshop" / "ExM_Workshop_Resources.zip"
+    if full.exists():
+        workshop["full_size"] = human_size(full.stat().st_size)
+
 def main():
     site = load("site.yml")
     fallback = json.load(open(DATA / "publications_fallback.json", encoding="utf-8"))
@@ -156,6 +204,7 @@ def main():
     if kit.exists():
         import shutil as _sh
         _sh.make_archive(str(OUT / "static" / "workshop" / "ExM_Workshop_Resources"), "zip", root_dir=kit.parent, base_dir=kit.name)
+        add_workshop_bundles(ctx["workshop"], kit)
     for page in ["index.html", "publications.html", "news.html", "workshop.html", "resources.html"]:
         (OUT / page).write_text(env.get_template(page).render(**ctx, page=page), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")

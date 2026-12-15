@@ -14,7 +14,7 @@
     </ul>
   </div>
   {% endif %}
-  <p class="ws-download"><a class="btn" href="static/workshop/ExM_Workshop_Resources.zip">Download the whole kit (.zip, about 55 MB)</a></p>
+  <p class="ws-download"><a class="btn" href="static/workshop/ExM_Workshop_Resources.zip">Download the whole kit (.zip, {{ workshop.full_size or "about 55 MB" }})</a></p>
 
   <div class="panel panel-apricot ws-formats">
     <h2 class="panel-title">Choose a format</h2>
@@ -25,17 +25,23 @@
         <div class="dataset-title">{{ f.name }}</div>
         <p class="ws-meta">{{ f.days }} · Lab manual {{ f.manual }}</p>
         <p>{{ f.what | md }}</p>
+        {% if f.zip_href %}<a class="btn ws-format-btn" href="{{ f.zip_href }}" download>Download {{ f.name | lower }} files</a>
+        <span class="ws-type">Zip · {{ f.zip_size }} · protocol, manual {{ f.manual }}, run sheets, safety, credits</span>{% endif %}
       </div>
       {% endfor %}
     </div>
   </div>
 
   <h2 class="display small ws-h">The materials</h2>
+  <p class="lead">Grouped by when you need them. Every file is also in the whole kit above.</p>
+  {% for st in workshop.stages %}
+  <h3 class="ws-group">{{ loop.index }}. {{ st.title }}</h3>
+  {% if st.text %}<p class="ws-stage-text">{{ st.text | md }}</p>{% endif %}
   <div class="ws-sections">
-    {% for s in workshop.sections %}
+    {% for s in st.sections %}
     <div class="ws-section">
       <h3>{{ s.title }}</h3>
-      <p>{{ s.text | md }}</p>
+      {% if s.text %}<p>{{ s.text | md }}</p>{% endif %}
       <ul class="ws-files">
         {% for f in s.files %}
         <li><a href="{{ f.href if f.href else 'static/workshop/ExM_Workshop_Resources/' ~ f.file }}" download>{{ f.label }}</a> <span class="ws-type">{{ f.type }}</span></li>
@@ -44,6 +50,7 @@
     </div>
     {% endfor %}
   </div>
+  {% endfor %}
 
   <h2 class="display small ws-h">Figures</h2>
   <p class="lead">Diagrams and bench photos from the protocol and lab manuals, free to reuse in your own slides and handouts.</p>

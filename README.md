@@ -15,6 +15,7 @@ and the live site updates itself within a couple of minutes.
 | Expansion microscopy resources and datasets | `data/expansion.yml` |
 | Lab members and alumni | `data/people.yml` |
 | Which papers are featured on the home page | `data/featured.yml` (list of DOIs) |
+| The ExM workshop page, its file groups and the per-format download zips | `data/workshop.yml` (files live in `static/workshop/ExM_Workshop_Resources/`) |
 
 Text between `*asterisks*` is shown in italics, and `[text](https://link)` makes a link.
 
