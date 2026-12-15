@@ -330,3 +330,9 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .band-right .pill, .band-left .pill { white-space: nowrap; }
 .band-left { align-items: center; }
 @media (max-width: 900px) { .band-right { flex-basis: auto; width: 150px; } .band-left { width: 100%; } }
+/* Team: no stagger, even spacing */
+.member:nth-child(even) { padding-top: 0; }
+.team { gap: 48px 40px; }
+#gallery { padding-top: 150px; }
+.affiliation-block { padding-bottom: 120px; }
+@media (max-width: 820px) { #gallery { padding-top: 110px; } .affiliation-block { padding-bottom: 80px; } }
