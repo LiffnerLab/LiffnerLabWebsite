@@ -1,11 +1,27 @@
 # "Run your own ExM workshop" page (workshop.html). Files live in static/workshop/ExM_Workshop_Resources/.
 # The whole folder is zipped automatically when the site is built.
 
+context: >-
+  Over the years we have run a number of hands-on expansion microscopy workshops with colleagues
+  around the world, and each one has taught us more about what works, what goes wrong and how best
+  to explain it. We want to make it easier for others in our community to do the same, so we have
+  collected the materials from those workshops here for anyone to use.
+
 intro: >-
   Everything you need to run a hands-on ultrastructure expansion microscopy (U-ExM) workshop for 10–20 people
   at your own institution: teaching slides, a full protocol, attendee lab manuals, day-by-day run sheets,
   a safety template, advertising materials and an organiser workbook. Text in [square brackets] is a placeholder
-  for you to fill in. Free to use and adapt for teaching; please credit the Liffner Lab and the slide contributors.
+  for you to fill in. Free to use and adapt for teaching; please credit the contributors below.
+
+# People who built or provided this content across the workshops we have taught.
+contributors:
+  - {name: Ben Liffner, place: Adelaide University}
+  - {name: Sabrina Absalon, place: Indiana University School of Medicine}
+  - {name: Virginie Hamel and Paul Guichard, place: University of Geneva}
+  - {name: Natalie Woo and Claire Brown, place: McGill University}
+  - {name: Roland Thünauer, place: Centre for Structural Systems Biology}
+  - {name: Dawson Ling, place: Walter and Eliza Hall Institute}
+  - {name: Izzy Jayasinghe, place: University of New South Wales}
 
 formats:
   - {name: "Dye-only", days: "2, 3 or 4 days", manual: "A", what: "NHS ester and DNA dye staining. The quickest route from sample to image, and the easiest to run."}

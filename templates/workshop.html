@@ -3,7 +3,17 @@
 {% block content %}
 <section class="wrap section page-top workshop">
   <h1 class="display">Run your own expansion microscopy workshop</h1>
+  {% if workshop.context %}<p class="lead">{{ workshop.context | md }}</p>{% endif %}
   <p class="lead">{{ workshop.intro | md }}</p>
+  {% if workshop.contributors %}
+  <div class="ws-thanks">
+    <h2>With thanks</h2>
+    <p>This content has been built with, or provided by, the people we have taught these workshops with over the years:</p>
+    <ul>
+      {% for c in workshop.contributors %}<li><strong>{{ c.name }}</strong> <span>{{ c.place }}</span></li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
   <p class="ws-download"><a class="btn" href="static/workshop/ExM_Workshop_Resources.zip">Download the whole kit (.zip, about 55 MB)</a></p>
 
   <div class="panel panel-apricot ws-formats">
