@@ -77,10 +77,7 @@
       {% endfor %}
     </div>
 
-    <div class="datasets">
-      <h3 class="display small">ExM Community</h3>
-    </div>
-    <div class="resource-list">
+    <div class="resource-list resource-list-after">
       {% for r in expansion.community %}
       <div>
         <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>

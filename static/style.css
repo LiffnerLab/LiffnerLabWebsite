@@ -478,3 +478,4 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .ws-stage-text { max-width: 760px; margin: 8px auto 0; text-align: center; color: var(--muted); }
 .ws-group { margin-top: 64px; }
 #expansion .datasets + .resource-list { margin-top: 18px; }
+#expansion .resource-list-after { margin-top: 56px; padding-top: 40px; border-top: 1px solid rgba(0,0,0,0.12); }
