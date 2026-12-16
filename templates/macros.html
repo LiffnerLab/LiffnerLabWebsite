@@ -14,3 +14,19 @@
   </div>
 </article>
 {%- endmacro %}
+
+{% macro tile(r) %}
+<div class="tile{% if not r.url %} tile-soon{% endif %}">
+  <span class="tile-title">{% if r.url %}<a class="tile-link" href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</span>
+  <span class="tile-text">{{ r.text | md }}</span>
+  {% if r.url %}<span class="tile-go">{{ r.action if r.action else ("Download" if r.url.endswith(".docx") else "Open") }} &rarr;</span>{% endif %}
+</div>
+{% endmacro %}
+
+{% macro pub_item(p, n, limit=None, show_year=True) %}
+<li class="pub"><span class="pub-n">{{ n }}</span>
+  {% if p.doi %}<a class="pub-title" href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}<span class="pub-title">{{ p.title }}</span>{% endif %}
+  <div class="pub-authors">{{ p.authors | authors(limit=limit) if limit else p.authors | authors }}</div>
+  <div class="pub-venue">{% if p.journal %}<em>{{ p.journal }}</em>{% endif %}{% if show_year and p.year %}{% if p.journal %}, {% endif %}{{ p.year }}{% endif %}</div>
+</li>
+{% endmacro %}

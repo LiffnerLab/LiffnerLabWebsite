@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import picture, news_card %}
+{% from "macros.html" import news_card, picture, pub_item, tile %}
 {% block content %}
 
 <div class="hero-bg">
@@ -56,39 +56,22 @@
   <div class="panel panel-apricot">
     <h2 class="panel-title">Expansion Microscopy</h2>
     <p class="lead">{{ expansion.intro | md }}</p>
-    <div class="resource-list">
-      {% for r in expansion.resources %}
-      <div>
-        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
-        <p>{{ r.text | md }}</p>
-      </div>
-      {% endfor %}
+    <div class="tile-grid tile-grid-1">
+      {% for r in expansion.resources %}{{ tile(r) }}{% endfor %}
     </div>
 
-    <div id="protocols" class="datasets">
-      <h3 class="display small">ExM Protocols</h3>
-    </div>
-    <div class="resource-list">
-      {% for r in expansion.protocols %}
-      <div>
-        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
-        <p>{{ r.text | md }}</p>
-      </div>
-      {% endfor %}
+    <h3 id="protocols" class="exm-sub">ExM Protocols</h3>
+    <div class="tile-grid tile-grid-2">
+      {% for r in expansion.protocols %}{{ tile(r) }}{% endfor %}
     </div>
 
-    <div class="resource-list resource-list-after">
-      {% for r in expansion.community %}
-      <div>
-        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
-        <p>{{ r.text | md }}</p>
-      </div>
-      {% endfor %}
+    <div class="tile-grid tile-grid-3 tile-grid-after">
+      {% for r in expansion.community %}{{ tile(r) }}{% endfor %}
     </div>
 
     <div id="datasets" class="datasets">
-      <h3 class="display small">ExM Datasets</h3>
-      <p class="lead">Our expansion microscopy image data are openly available for anyone to explore and reanalyse.</p>
+      <h3 class="exm-sub">ExM Datasets</h3>
+      <p class="exm-sub-text">Our expansion microscopy image data are openly available for anyone to explore and reanalyse.</p>
       <div class="dataset-grid">
         {% for d in expansion.datasets %}
         <div class="dataset">
@@ -108,14 +91,9 @@
 <section id="papers" class="wrap">
   <div class="panel panel-lilac">
     <h2 class="panel-title">Featured publications</h2>
-    <div class="pub-list">
-      {% for p in featured %}
-      <div class="pub">
-        <h3><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a></h3>
-        <p>{{ p.authors | authors(limit=4) }} · <em>{{ p.journal }}</em> ({{ p.year }})</p>
-      </div>
-      {% endfor %}
-    </div>
+    <ol class="pub-list">
+      {% for p in featured %}{{ pub_item(p, loop.index, limit=6) }}{% endfor %}
+    </ol>
     <div class="center"><a href="publications.html" class="btn">All Publications</a></div>
   </div>
   {% if site.images.featured_micrograph %}{{ picture(site.images.featured_micrograph, "Featured micrograph", "featured-micrograph") }}{% endif %}
