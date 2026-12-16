@@ -16,7 +16,8 @@ intro: >-
 # People who built or provided this content across the workshops we have taught.
 # People who built or provided this content across the workshops we have taught.
 contributors:
-  - {name: Sabrina Absalon and James Blauwkamp, place: Indiana University School of Medicine}
+  - {name: Sabrina Absalon, place: Indiana University School of Medicine}
+  - {name: James Blauwkamp, place: The Ohio State University}
   - {name: Virginie Hamel and Paul Guichard, place: University of Geneva}
   - {name: Natalie Woo and Claire Brown, place: McGill University}
   - {name: Roland Thünauer, place: Centre for Structural Systems Biology}
