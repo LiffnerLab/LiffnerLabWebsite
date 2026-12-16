@@ -101,7 +101,7 @@ stages:
           - {label: "Gels-only, 3 days", file: 04_Run_sheets/07_Gels-only_3_days.docx}
           - {label: "Gels-only, 4 days", file: 04_Run_sheets/08_Gels-only_4_days.docx}
       - title: Teaching
-        text: A 213-slide deck with presenter notes written so anyone can present it, and a plan for which slides to use in each session.
+        text: A 198-slide deck with presenter notes written so anyone can present it, and a plan for which slides to use in each session.
         files:
           - {label: "Teaching slides", file: 01_Teaching_slides/ExM_Workshop_Teaching_Slides.pptx}
           - {label: "Lecture plan", file: 01_Teaching_slides/Lecture_plan.docx}
