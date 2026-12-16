@@ -477,3 +477,4 @@ img.funder { width: auto; max-width: 200px; height: 56px; border-radius: 0; }
 .ws-format-grid .ws-type { margin-top: 8px; }
 .ws-stage-text { max-width: 760px; margin: 8px auto 0; text-align: center; color: var(--muted); }
 .ws-group { margin-top: 64px; }
+#expansion .datasets + .resource-list { margin-top: 18px; }

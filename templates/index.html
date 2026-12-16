@@ -65,6 +65,30 @@
       {% endfor %}
     </div>
 
+    <div id="protocols" class="datasets">
+      <h3 class="display small">ExM Protocols</h3>
+    </div>
+    <div class="resource-list">
+      {% for r in expansion.protocols %}
+      <div>
+        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
+        <p>{{ r.text | md }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="datasets">
+      <h3 class="display small">ExM Community</h3>
+    </div>
+    <div class="resource-list">
+      {% for r in expansion.community %}
+      <div>
+        <h3>{% if r.url %}<a href="{{ r.url }}">{{ r.title | md }}</a>{% else %}{{ r.title | md }}{% endif %}</h3>
+        <p>{{ r.text | md }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
     <div id="datasets" class="datasets">
       <h3 class="display small">ExM Datasets</h3>
       <p class="lead">Our expansion microscopy image data are openly available for anyone to explore and reanalyse.</p>

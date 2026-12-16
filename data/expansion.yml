@@ -1,20 +1,27 @@
 # The "Expansion" panel: introduction, resources and datasets.
 
-intro: Expansion microscopy physically enlarges fixed cells in a swellable gel, so a standard confocal can resolve structures once only visible by electron microscopy. We run U-ExM (~4×) and MAGNIFY (~10×), and share what we learn.
+intro: Almost all projects in our lab involve expansion microscopy, which physically enlarges fixed samples in a swellable gel so a standard confocal can resolve structures once only visible by electron microscopy. We typically perform U-ExM (~4×) and MAGNIFY (~10×), and do our best to share our experiences with the community.
 
+# Shown first, under the introduction.
 resources:
-  - title: MoTissU-ExM protocol
-    url: static/protocols/MoTissU-ExM_protocol.docx
-    text: Our step-by-step protocol for expanding mosquito tissues with their parasites, with imaging tips, troubleshooting and an FAQ (Word; Supplementary Information from [our *BMC Methods* paper](https://doi.org/10.1186/s44330-024-00013-4)).
-  - title: Expansion Microscopy in Parasitology
-    url: https://www.frontiersin.org/research-topics/85109/expansion-microscopy-in-parasitology-exploring-parasite-structure-function-and-host-interactions
-    text: Our *Frontiers in Parasitology* Research Topic, open for submissions until 15 March 2027.
-  - title: Run your own ExM workshop
+  - title: Run your own expansion microscopy workshop
     url: workshop.html
     text: Slides, protocol, lab manuals, run sheets, safety and advertising templates for running a hands-on U-ExM workshop.
+
+# Shown under the "ExM Protocols" heading.
+protocols:
   - title: Our everyday U-ExM protocol
     url: static/protocols/Generalised_U-ExM_Protocol.docx
     text: The generalised U-ExM protocol we use for day-to-day experiments, with reagents, recipes, staining dilutions and gel freezing (Word, by Ben Liffner, Sabrina Absalon and James Blauwkamp).
+  - title: MoTissU-ExM protocol
+    url: static/protocols/MoTissU-ExM_protocol.docx
+    text: Our step-by-step protocol for expanding mosquito tissues with their parasites, with imaging tips, troubleshooting and an FAQ (Word; Supplementary Information from [our *BMC Methods* paper](https://doi.org/10.1186/s44330-024-00013-4)).
+
+# Shown under the "ExM Community" heading.
+community:
+  - title: "Call for papers: Expansion Microscopy in Parasitology"
+    url: https://www.frontiersin.org/research-topics/85109/expansion-microscopy-in-parasitology-exploring-parasite-structure-function-and-host-interactions
+    text: Submit your work to our *Frontiers in Parasitology* Research Topic, open for submissions until 15 March 2027.
   - title: Other ExM resources
     url: resources.html
     text: Training, protocols and analysis tools from the wider expansion microscopy community, including GenExM and the Guichard–Hamel lab.
