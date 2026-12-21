@@ -592,3 +592,4 @@ html { font-size-adjust: 0.43; }
 .footer-badge { width: 440px; max-width: 90vw; }
 @media (max-width: 900px) { .footer-badge-wrap { padding-top: 22px; } .footer-badge { width: 94vw; max-width: 480px; } }
 @media (max-width: 900px) { .affiliation-block { padding-bottom: 64px; } }
+@media (max-width: 900px) { .page-top { padding-top: 64px !important; } }
