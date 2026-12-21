@@ -39,6 +39,12 @@ formats:
     manual: "A"
     what: "NHS ester and DNA dye staining. The quickest route from sample to image, and the easiest to run."
     zip: ExM_workshop_dye-only
+    choose_if:
+      - It's most attendees' first experience of expansion microscopy, or they come from a mix of backgrounds.
+      - You want everyone to image their own gel with the fewest things that can go wrong.
+      - Time or budget is tight. The 2-day version starts from fixed, pre-anchored coverslips and needs no antibodies.
+      - You want to show what makes U-ExM exciting, because the NHS ester stain gives an EM-like view of the whole cell.
+    keep_in_mind: Attendees won't label specific proteins, so it shows less of how ExM would work for their own targets.
     bundle:
       - 03_Lab_manuals/Lab_manual_A_dye-only_staining.docx
       - 04_Run_sheets/01_Dye-only_2_days.docx
@@ -49,6 +55,11 @@ formats:
     manual: "B"
     what: "Primary and secondary antibodies plus NHS ester and DNA dye. Needs at least three days because anchoring and the primary both run overnight."
     zip: ExM_workshop_antibody
+    choose_if:
+      - Attendees plan to use ExM on their own proteins of interest and need to learn antibody staining of gels.
+      - You want to cover the practical questions people ask most, such as antibody choice, dilutions and incubation times after expansion.
+      - You can give it at least three days, with a little more microscope time per attendee.
+    keep_in_mind: There are more reagents to prepare (antibodies, BSA and PBS-T) and the most steps that can go wrong, so a full test run beforehand matters most here.
     bundle:
       - 03_Lab_manuals/Lab_manual_B_antibody_staining.docx
       - 04_Run_sheets/04_Antibody_3_days.docx
@@ -58,6 +69,11 @@ formats:
     manual: "C"
     what: "Attendees cast, expand, shrink and mount gels, then image stained gels you prepare in advance. Teaches the handling skills without the staining time."
     zip: ExM_workshop_gels-only
+    choose_if:
+      - Your lab space, cell culture or staining capacity is limited, or you're running it through an imaging facility.
+      - You want to concentrate on gel handling (casting, expanding, shrinking, mounting and freezing), which is where most newcomers struggle.
+      - You want guaranteed good imaging, because attendees image gels you have already stained and checked.
+    keep_in_mind: Attendees don't stain their own samples, and you need about 8–10 stained, frozen gels ready in advance.
     bundle:
       - 03_Lab_manuals/Lab_manual_C_gels_only.docx
       - 04_Run_sheets/06_Gels-only_2_days.docx

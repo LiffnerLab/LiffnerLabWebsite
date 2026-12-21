@@ -531,3 +531,11 @@ a.pub-title:hover { text-decoration: underline; color: var(--ink-teal); }
 #expansion .dataset-links { justify-content: center; }
 .pub-n { display: none; }
 .pub-list .pub { padding-left: 0; }
+
+/* Workshop formats: why choose each */
+.ws-choose-h { font-weight: 600; margin: 14px 0 6px !important; color: var(--ink) !important; }
+.ws-choose { text-align: left; margin: 0 0 12px; padding-left: 20px; font-size: 16px; line-height: 1.45; color: var(--muted); }
+.ws-choose li { margin-bottom: 6px; }
+.ws-keep { text-align: left; font-size: 15.5px !important; background: rgba(0,0,0,0.035); border-radius: 12px; padding: 10px 12px; margin: 4px 0 16px !important; }
+.ws-format-grid .dataset { display: flex; flex-direction: column; }
+.ws-format-grid .dataset .ws-format-btn { margin-top: auto; }

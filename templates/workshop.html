@@ -18,13 +18,18 @@
 
   <div class="panel panel-apricot ws-formats">
     <h2 class="panel-title">Choose a format</h2>
-    <p>Pick the staining type first, then the length. Longer formats add lectures, fixation and anchoring, more microscope time, experimental design and participant presentations; the wet-lab work stays the same.</p>
+    <p>Pick the staining type first, then the length. Longer formats add lectures, fixation and anchoring, more microscope time, experimental design and participant presentations; the wet-lab work stays the same. Shorter formats start from samples you fix (and, for 2 days, anchor) in advance. The 4-day versions suit attendees who want to plan how they'll use ExM in their own projects.</p>
     <div class="ws-format-grid">
       {% for f in workshop.formats %}
       <div class="dataset">
         <div class="dataset-title">{{ f.name }}</div>
         <p class="ws-meta">{{ f.days }} · Lab manual {{ f.manual }}</p>
         <p>{{ f.what | md }}</p>
+        {% if f.choose_if %}
+        <p class="ws-choose-h">Choose this if…</p>
+        <ul class="ws-choose">{% for c in f.choose_if %}<li>{{ c | md }}</li>{% endfor %}</ul>
+        {% endif %}
+        {% if f.keep_in_mind %}<p class="ws-keep"><strong>Keep in mind:</strong> {{ f.keep_in_mind | md }}</p>{% endif %}
         {% if f.zip_href %}<a class="btn ws-format-btn" href="{{ f.zip_href }}" download>Download {{ f.name | lower }} files</a>
         <span class="ws-type">Zip · {{ f.zip_size }} · protocol, manual {{ f.manual }}, run sheets, safety, credits</span>{% endif %}
       </div>
