@@ -539,3 +539,9 @@ a.pub-title:hover { text-decoration: underline; color: var(--ink-teal); }
 .ws-keep { text-align: left; font-size: 15.5px !important; background: rgba(0,0,0,0.035); border-radius: 12px; padding: 10px 12px; margin: 4px 0 16px !important; }
 .ws-format-grid .dataset { display: flex; flex-direction: column; }
 .ws-format-grid .dataset .ws-format-btn { margin-top: auto; }
+
+/* Lab logo (M1 bookend) in the header */
+.wordmark-logo { display: flex; align-items: center; line-height: 0; }
+.wordmark-logo .logo-banner { height: 48px; width: auto; display: block; }
+@media (max-width: 900px) { .wordmark-logo .logo-banner { height: 34px; } }
+@media (max-width: 380px) { .wordmark-logo .logo-banner { height: 30px; } }
