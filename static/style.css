@@ -545,3 +545,23 @@ a.pub-title:hover { text-decoration: underline; color: var(--ink-teal); }
 .wordmark-logo .logo-banner { height: 48px; width: auto; display: block; }
 @media (max-width: 900px) { .wordmark-logo .logo-banner { height: 34px; } }
 @media (max-width: 380px) { .wordmark-logo .logo-banner { height: 30px; } }
+
+/* ===== Typography to match the logo (Montserrat) ===== */
+:root { --display: "Montserrat", Arial, sans-serif; --body: "Montserrat", Arial, sans-serif; }
+html { font-size-adjust: 0.43; }
+.logo-banner, .logo-banner * { font-size-adjust: none; }
+.display { font-weight: 700; letter-spacing: 0.01em; }
+.hero h1, .band h2 { font-weight: 700; letter-spacing: 0.005em; }
+.year, .exm-sub, .ws-thanks h2 { font-weight: 700; }
+
+/* Hexagon badge in the footer */
+.footer-badge-wrap { display: flex; justify-content: center; padding-top: 44px; }
+.footer-badge { display: block; width: 190px; height: auto; }
+.footer-badge-wrap + .footer-grid { padding-top: 20px; }
+@media (max-width: 900px) { .footer-badge { width: 170px; } }
+
+/* Mobile: banner logo fills the top bar */
+@media (max-width: 900px) {
+  .wordmark-logo { flex: 1 1 auto; min-width: 0; margin-right: 14px; }
+  .wordmark-logo .logo-banner { width: 100%; max-width: 520px; height: auto; }
+}
