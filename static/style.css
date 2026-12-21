@@ -565,3 +565,6 @@ html { font-size-adjust: 0.43; }
   .wordmark-logo { flex: 1 1 auto; min-width: 0; margin-right: 14px; }
   .wordmark-logo .logo-banner { width: 100%; max-width: 520px; height: auto; }
 }
+/* Bigger footer badge */
+.footer-badge { width: 340px; max-width: 80vw; }
+@media (max-width: 900px) { .footer-badge { width: 82vw; max-width: 380px; } }
