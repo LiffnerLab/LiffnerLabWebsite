@@ -568,3 +568,27 @@ html { font-size-adjust: 0.43; }
 /* Bigger footer badge */
 .footer-badge { width: 340px; max-width: 80vw; }
 @media (max-width: 900px) { .footer-badge { width: 82vw; max-width: 380px; } }
+
+/* ===== Mobile header: centred logo, menu button underneath ===== */
+@media (max-width: 900px) {
+  .site-header { flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding-top: 12px; padding-bottom: 10px; }
+  .wordmark-logo { flex: 0 0 auto; margin: 0; width: 100%; justify-content: center; }
+  .wordmark-logo .logo-banner { width: 92%; max-width: 460px; height: auto; }
+  .nav-mobile summary { width: auto; height: 32px; flex-direction: row; align-items: center; gap: 0; padding: 0 16px 0 14px; border: 1.5px solid var(--ink); border-radius: 999px; font-family: var(--body); font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+  .nav-mobile summary .bars { position: relative; width: 18px; height: 10px; margin-right: 10px; }
+  .nav-mobile summary .bars span { position: absolute; left: 0; right: 0; height: 1.5px; background: var(--ink); transition: transform 0.2s ease; }
+  .nav-mobile summary .bars span:first-child { top: 0; }
+  .nav-mobile summary .bars span:last-child { bottom: 0; }
+  .nav-mobile[open] summary .bars span:first-child { transform: translateY(4.25px) rotate(45deg); }
+  .nav-mobile[open] summary .bars span:last-child { transform: translateY(-4.25px) rotate(-45deg); }
+  .nav-mobile summary::after { content: "Menu"; }
+  .nav-mobile[open] summary::after { content: "Close"; }
+  .nav-mobile summary .bars, .nav-mobile[open] summary .bars { background: transparent; display: block; transform: none !important; }
+  .nav-mobile nav { padding-top: 140px; }
+}
+/* Footer badge: bigger, tighter gaps */
+.footer-badge-wrap { padding-top: 28px; }
+.footer-badge-wrap + .footer-grid { padding-top: 12px; }
+.footer-badge { width: 440px; max-width: 90vw; }
+@media (max-width: 900px) { .footer-badge-wrap { padding-top: 22px; } .footer-badge { width: 94vw; max-width: 480px; } }
+@media (max-width: 900px) { .affiliation-block { padding-bottom: 64px; } }
